@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "artifact_kind": "stock_index",
-  "run_id": "20261207T233218Z",
-  "generated_at": "2026-12-08T00:06:28Z",
-  "last_updated": "2026-12-08T00:06:28Z",
+  "run_id": "20261208T214246Z",
+  "generated_at": "2026-12-08T22:14:47Z",
+  "last_updated": "2026-12-08T22:14:47Z",
   "stocks": {
     "00400A": {
       "symbol": "00400A",
@@ -2602,11 +2602,11 @@
       "name": "台泥",
       "industry": "水泥工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:36Z",
+      "last_succeeded_at": "2026-12-08T21:45:31Z",
       "in_snapshot": true
     },
     "1102": {
@@ -2998,11 +2998,11 @@
       "name": "台塑",
       "industry": "塑膠工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:39Z",
+      "last_succeeded_at": "2026-12-08T21:45:33Z",
       "in_snapshot": true
     },
     "1303": {
@@ -3010,11 +3010,11 @@
       "name": "南亞",
       "industry": "塑膠工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:41Z",
+      "last_succeeded_at": "2026-12-08T21:45:35Z",
       "in_snapshot": true
     },
     "1304": {
@@ -3034,11 +3034,11 @@
       "name": "華夏",
       "industry": "塑膠工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:50Z",
+      "last_succeeded_at": "2026-12-08T21:46:37Z",
       "in_snapshot": true
     },
     "1307": {
@@ -3214,11 +3214,11 @@
       "name": "台化",
       "industry": "塑膠工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:15Z",
+      "last_succeeded_at": "2026-12-08T21:47:09Z",
       "in_snapshot": true
     },
     "1336": {
@@ -4306,11 +4306,11 @@
       "name": "濱川",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:29Z",
+      "last_succeeded_at": "2026-12-08T21:47:11Z",
       "in_snapshot": true
     },
     "1570": {
@@ -4534,11 +4534,11 @@
       "name": "華榮",
       "industry": "電器電纜",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:43Z",
+      "last_succeeded_at": "2026-12-08T21:47:13Z",
       "in_snapshot": true
     },
     "1609": {
@@ -4714,11 +4714,11 @@
       "name": "東聯",
       "industry": "化學生技醫療",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:46Z",
+      "last_succeeded_at": "2026-12-08T21:47:15Z",
       "in_snapshot": true
     },
     "1711": {
@@ -5098,11 +5098,11 @@
       "name": "光洋科",
       "industry": "其他電子類",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:48Z",
+      "last_succeeded_at": "2026-12-08T21:47:17Z",
       "in_snapshot": true
     },
     "1786": {
@@ -5182,11 +5182,11 @@
       "name": "台玻",
       "industry": "玻璃陶瓷",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:50Z",
+      "last_succeeded_at": "2026-12-08T21:47:19Z",
       "in_snapshot": true
     },
     "1805": {
@@ -5266,11 +5266,11 @@
       "name": "富喬",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:52Z",
+      "last_succeeded_at": "2026-12-08T21:47:21Z",
       "in_snapshot": true
     },
     "1817": {
@@ -5458,11 +5458,11 @@
       "name": "中鴻",
       "industry": "鋼鐵工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:54Z",
+      "last_succeeded_at": "2026-12-08T21:47:23Z",
       "in_snapshot": true
     },
     "2015": {
@@ -5638,11 +5638,11 @@
       "name": "允強",
       "industry": "鋼鐵工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:56Z",
+      "last_succeeded_at": "2026-12-08T21:47:25Z",
       "in_snapshot": true
     },
     "2035": {
@@ -5830,11 +5830,11 @@
       "name": "南港",
       "industry": "橡膠工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:37:59Z",
+      "last_succeeded_at": "2026-12-08T21:47:27Z",
       "in_snapshot": true
     },
     "2102": {
@@ -6250,11 +6250,11 @@
       "name": "聯電",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:43Z",
+      "last_succeeded_at": "2026-12-08T21:45:37Z",
       "in_snapshot": true
     },
     "2305": {
@@ -6418,11 +6418,11 @@
       "name": "台積電",
       "industry": "上市電子",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:47Z",
+      "last_succeeded_at": "2026-12-08T21:45:38Z",
       "in_snapshot": true
     },
     "2331": {
@@ -6634,11 +6634,11 @@
       "name": "華碩",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:49Z",
+      "last_succeeded_at": "2026-12-08T21:45:40Z",
       "in_snapshot": true
     },
     "2359": {
@@ -6946,11 +6946,11 @@
       "name": "研華",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:51Z",
+      "last_succeeded_at": "2026-12-08T21:45:42Z",
       "in_snapshot": true
     },
     "2397": {
@@ -7918,11 +7918,11 @@
       "name": "太子",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:19Z",
+      "last_succeeded_at": "2026-12-08T21:56:53Z",
       "in_snapshot": true
     },
     "2514": {
@@ -7942,11 +7942,11 @@
       "name": "中工",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:53Z",
+      "last_succeeded_at": "2026-12-08T21:51:43Z",
       "in_snapshot": true
     },
     "2516": {
@@ -7954,11 +7954,11 @@
       "name": "新建",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:48:21Z",
+      "last_succeeded_at": "2026-12-08T21:58:44Z",
       "in_snapshot": true
     },
     "2520": {
@@ -7966,11 +7966,11 @@
       "name": "冠德",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:09Z",
+      "last_succeeded_at": "2026-12-08T21:56:47Z",
       "in_snapshot": true
     },
     "2524": {
@@ -7990,11 +7990,11 @@
       "name": "宏璟",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:38Z",
+      "last_succeeded_at": "2026-12-08T21:49:22Z",
       "in_snapshot": true
     },
     "2528": {
@@ -8002,11 +8002,11 @@
       "name": "皇普",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:38Z",
+      "last_succeeded_at": "2026-12-08T21:57:36Z",
       "in_snapshot": true
     },
     "2530": {
@@ -8014,11 +8014,11 @@
       "name": "華建",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:46:41Z",
+      "last_succeeded_at": "2026-12-08T21:57:56Z",
       "in_snapshot": true
     },
     "2534": {
@@ -8026,11 +8026,11 @@
       "name": "宏盛",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:46:02Z",
+      "last_succeeded_at": "2026-12-08T21:57:44Z",
       "in_snapshot": true
     },
     "2535": {
@@ -8062,11 +8062,11 @@
       "name": "聯上發",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:46:00Z",
+      "last_succeeded_at": "2026-12-08T21:57:42Z",
       "in_snapshot": true
     },
     "2538": {
@@ -8086,11 +8086,11 @@
       "name": "櫻花建",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:46:20Z",
+      "last_succeeded_at": "2026-12-08T21:57:48Z",
       "in_snapshot": true
     },
     "2540": {
@@ -8098,11 +8098,11 @@
       "name": "愛山林",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:06Z",
+      "last_succeeded_at": "2026-12-08T21:56:45Z",
       "in_snapshot": true
     },
     "2542": {
@@ -8110,11 +8110,11 @@
       "name": "興富發",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:36Z",
+      "last_succeeded_at": "2026-12-08T21:54:43Z",
       "in_snapshot": true
     },
     "2543": {
@@ -8122,11 +8122,11 @@
       "name": "皇昌",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:35Z",
+      "last_succeeded_at": "2026-12-08T21:57:34Z",
       "in_snapshot": true
     },
     "2545": {
@@ -8158,11 +8158,11 @@
       "name": "日勝生",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:44:28Z",
+      "last_succeeded_at": "2026-12-08T21:56:39Z",
       "in_snapshot": true
     },
     "2548": {
@@ -8170,11 +8170,11 @@
       "name": "華固",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:33Z",
+      "last_succeeded_at": "2026-12-08T21:57:32Z",
       "in_snapshot": true
     },
     "2596": {
@@ -8194,11 +8194,11 @@
       "name": "潤弘",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:01Z",
+      "last_succeeded_at": "2026-12-08T21:47:29Z",
       "in_snapshot": true
     },
     "2601": {
@@ -8206,11 +8206,11 @@
       "name": "益航",
       "industry": "貿易百貨",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:26Z",
+      "last_succeeded_at": "2026-12-08T21:56:57Z",
       "in_snapshot": true
     },
     "2603": {
@@ -8218,11 +8218,11 @@
       "name": "長榮",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:41:20Z",
+      "last_succeeded_at": "2026-12-08T21:52:55Z",
       "in_snapshot": true
     },
     "2605": {
@@ -8230,11 +8230,11 @@
       "name": "新興",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:33Z",
+      "last_succeeded_at": "2026-12-08T21:48:27Z",
       "in_snapshot": true
     },
     "2606": {
@@ -8242,11 +8242,11 @@
       "name": "裕民",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:41:56Z",
+      "last_succeeded_at": "2026-12-08T21:54:26Z",
       "in_snapshot": true
     },
     "2607": {
@@ -8254,11 +8254,11 @@
       "name": "榮運",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:44Z",
+      "last_succeeded_at": "2026-12-08T21:57:40Z",
       "in_snapshot": true
     },
     "2608": {
@@ -8278,11 +8278,11 @@
       "name": "陽明",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:41:35Z",
+      "last_succeeded_at": "2026-12-08T21:53:21Z",
       "in_snapshot": true
     },
     "2610": {
@@ -8290,11 +8290,11 @@
       "name": "華航",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:28Z",
+      "last_succeeded_at": "2026-12-08T21:49:38Z",
       "in_snapshot": true
     },
     "2611": {
@@ -8302,11 +8302,11 @@
       "name": "志信",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:47:39Z",
+      "last_succeeded_at": "2026-12-08T21:58:38Z",
       "in_snapshot": true
     },
     "2612": {
@@ -8338,11 +8338,11 @@
       "name": "東森",
       "industry": "其他",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:40Z",
+      "last_succeeded_at": "2026-12-08T21:57:38Z",
       "in_snapshot": true
     },
     "2615": {
@@ -8350,11 +8350,11 @@
       "name": "萬海",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:41:48Z",
+      "last_succeeded_at": "2026-12-08T21:53:34Z",
       "in_snapshot": true
     },
     "2616": {
@@ -8374,11 +8374,11 @@
       "name": "台航",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:47:36Z",
+      "last_succeeded_at": "2026-12-08T21:58:36Z",
       "in_snapshot": true
     },
     "2618": {
@@ -8386,11 +8386,11 @@
       "name": "長榮航",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:35Z",
+      "last_succeeded_at": "2026-12-08T21:50:56Z",
       "in_snapshot": true
     },
     "2630": {
@@ -8398,11 +8398,11 @@
       "name": "亞航",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:15Z",
+      "last_succeeded_at": "2026-12-08T21:56:51Z",
       "in_snapshot": true
     },
     "2633": {
@@ -8410,11 +8410,11 @@
       "name": "台灣高鐵",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:46Z",
+      "last_succeeded_at": "2026-12-08T21:55:28Z",
       "in_snapshot": true
     },
     "2634": {
@@ -8422,11 +8422,11 @@
       "name": "漢翔",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:41:54Z",
+      "last_succeeded_at": "2026-12-08T21:53:51Z",
       "in_snapshot": true
     },
     "2636": {
@@ -8446,11 +8446,11 @@
       "name": "慧洋-KY",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:41:58Z",
+      "last_succeeded_at": "2026-12-08T21:54:28Z",
       "in_snapshot": true
     },
     "2640": {
@@ -8506,11 +8506,11 @@
       "name": "長榮航太",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:44:10Z",
+      "last_succeeded_at": "2026-12-08T21:56:32Z",
       "in_snapshot": true
     },
     "2646": {
@@ -8518,11 +8518,11 @@
       "name": "星宇航空",
       "industry": "航運業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:44Z",
+      "last_succeeded_at": "2026-12-08T21:55:26Z",
       "in_snapshot": true
     },
     "2701": {
@@ -8902,11 +8902,11 @@
       "name": "彰銀",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:51Z",
+      "last_succeeded_at": "2026-12-08T21:51:10Z",
       "in_snapshot": true
     },
     "2812": {
@@ -8914,11 +8914,11 @@
       "name": "台中銀",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:57Z",
+      "last_succeeded_at": "2026-12-08T21:52:53Z",
       "in_snapshot": true
     },
     "2816": {
@@ -8938,11 +8938,11 @@
       "name": "華票",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:23Z",
+      "last_succeeded_at": "2026-12-08T21:56:55Z",
       "in_snapshot": true
     },
     "2832": {
@@ -8962,11 +8962,11 @@
       "name": "臺企銀",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:25Z",
+      "last_succeeded_at": "2026-12-08T21:49:36Z",
       "in_snapshot": true
     },
     "2836": {
@@ -8974,11 +8974,11 @@
       "name": "高雄銀",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:37Z",
+      "last_succeeded_at": "2026-12-08T21:55:48Z",
       "in_snapshot": true
     },
     "2838": {
@@ -8986,11 +8986,11 @@
       "name": "聯邦銀",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:11Z",
+      "last_succeeded_at": "2026-12-08T21:56:49Z",
       "in_snapshot": true
     },
     "2845": {
@@ -8998,11 +8998,11 @@
       "name": "遠東銀",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:40Z",
+      "last_succeeded_at": "2026-12-08T21:55:22Z",
       "in_snapshot": true
     },
     "2849": {
@@ -9034,11 +9034,11 @@
       "name": "中再保",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:50Z",
+      "last_succeeded_at": "2026-12-08T21:55:32Z",
       "in_snapshot": true
     },
     "2852": {
@@ -9058,11 +9058,11 @@
       "name": "統一證",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:39Z",
+      "last_succeeded_at": "2026-12-08T21:48:34Z",
       "in_snapshot": true
     },
     "2867": {
@@ -9082,11 +9082,11 @@
       "name": "華南金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:55Z",
+      "last_succeeded_at": "2026-12-08T21:52:18Z",
       "in_snapshot": true
     },
     "2881": {
@@ -9094,11 +9094,11 @@
       "name": "富邦金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:54Z",
+      "last_succeeded_at": "2026-12-08T21:45:44Z",
       "in_snapshot": true
     },
     "2882": {
@@ -9106,11 +9106,11 @@
       "name": "國泰金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:56Z",
+      "last_succeeded_at": "2026-12-08T21:45:46Z",
       "in_snapshot": true
     },
     "2883": {
@@ -9118,11 +9118,11 @@
       "name": "凱基金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:23Z",
+      "last_succeeded_at": "2026-12-08T21:48:17Z",
       "in_snapshot": true
     },
     "2884": {
@@ -9130,11 +9130,11 @@
       "name": "玉山金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:30Z",
+      "last_succeeded_at": "2026-12-08T21:49:41Z",
       "in_snapshot": true
     },
     "2885": {
@@ -9142,11 +9142,11 @@
       "name": "元大金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:38Z",
+      "last_succeeded_at": "2026-12-08T21:46:25Z",
       "in_snapshot": true
     },
     "2886": {
@@ -9154,11 +9154,11 @@
       "name": "兆豐金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:33Z",
+      "last_succeeded_at": "2026-12-08T21:50:21Z",
       "in_snapshot": true
     },
     "2887": {
@@ -9166,11 +9166,11 @@
       "name": "台新新光金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:34Z",
+      "last_succeeded_at": "2026-12-08T21:46:21Z",
       "in_snapshot": true
     },
     "2889": {
@@ -9178,11 +9178,11 @@
       "name": "國票金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:56Z",
+      "last_succeeded_at": "2026-12-08T21:55:38Z",
       "in_snapshot": true
     },
     "2890": {
@@ -9190,11 +9190,11 @@
       "name": "永豐金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:31Z",
+      "last_succeeded_at": "2026-12-08T21:50:09Z",
       "in_snapshot": true
     },
     "2891": {
@@ -9202,11 +9202,11 @@
       "name": "中信金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:12Z",
+      "last_succeeded_at": "2026-12-08T21:49:33Z",
       "in_snapshot": true
     },
     "2892": {
@@ -9214,11 +9214,11 @@
       "name": "第一金",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:41:22Z",
+      "last_succeeded_at": "2026-12-08T21:53:08Z",
       "in_snapshot": true
     },
     "2897": {
@@ -9226,11 +9226,11 @@
       "name": "王道銀行",
       "industry": "金融保險",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:01Z",
+      "last_succeeded_at": "2026-12-08T21:55:42Z",
       "in_snapshot": true
     },
     "2901": {
@@ -9250,11 +9250,11 @@
       "name": "遠百",
       "industry": "貿易百貨",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:55Z",
+      "last_succeeded_at": "2026-12-08T21:56:30Z",
       "in_snapshot": true
     },
     "2904": {
@@ -9274,11 +9274,11 @@
       "name": "三商",
       "industry": "貿易百貨",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:29Z",
+      "last_succeeded_at": "2026-12-08T21:57:28Z",
       "in_snapshot": true
     },
     "2906": {
@@ -9334,11 +9334,11 @@
       "name": "統一超",
       "industry": "貿易百貨",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:52Z",
+      "last_succeeded_at": "2026-12-08T21:55:34Z",
       "in_snapshot": true
     },
     "2913": {
@@ -9346,11 +9346,11 @@
       "name": "農林",
       "industry": "貿易百貨",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:44:58Z",
+      "last_succeeded_at": "2026-12-08T21:56:41Z",
       "in_snapshot": true
     },
     "2915": {
@@ -9358,11 +9358,11 @@
       "name": "潤泰全",
       "industry": "貿易百貨",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:59Z",
+      "last_succeeded_at": "2026-12-08T21:55:40Z",
       "in_snapshot": true
     },
     "2916": {
@@ -9538,11 +9538,11 @@
       "name": "豐達科",
       "industry": "鋼鐵工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:47:34Z",
+      "last_succeeded_at": "2026-12-08T21:58:34Z",
       "in_snapshot": true
     },
     "3005": {
@@ -9550,11 +9550,11 @@
       "name": "神基",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:34Z",
+      "last_succeeded_at": "2026-12-08T21:54:41Z",
       "in_snapshot": true
     },
     "3006": {
@@ -9562,11 +9562,11 @@
       "name": "晶豪科",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:27Z",
+      "last_succeeded_at": "2026-12-08T21:48:21Z",
       "in_snapshot": true
     },
     "3008": {
@@ -9574,11 +9574,11 @@
       "name": "大立光",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:48Z",
+      "last_succeeded_at": "2026-12-08T21:55:30Z",
       "in_snapshot": true
     },
     "3010": {
@@ -9586,11 +9586,11 @@
       "name": "華立",
       "industry": "電子通路業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:05Z",
+      "last_succeeded_at": "2026-12-08T21:49:31Z",
       "in_snapshot": true
     },
     "3011": {
@@ -9598,11 +9598,11 @@
       "name": "今皓",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:51Z",
+      "last_succeeded_at": "2026-12-08T21:56:28Z",
       "in_snapshot": true
     },
     "3013": {
@@ -9610,11 +9610,11 @@
       "name": "晟銘電",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:41:52Z",
+      "last_succeeded_at": "2026-12-08T21:53:38Z",
       "in_snapshot": true
     },
     "3014": {
@@ -9622,11 +9622,11 @@
       "name": "聯陽",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:46:18Z",
+      "last_succeeded_at": "2026-12-08T21:57:46Z",
       "in_snapshot": true
     },
     "3015": {
@@ -9646,11 +9646,11 @@
       "name": "嘉晶",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:31Z",
+      "last_succeeded_at": "2026-12-08T21:49:16Z",
       "in_snapshot": true
     },
     "3017": {
@@ -9658,11 +9658,11 @@
       "name": "奇鋐",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:42Z",
+      "last_succeeded_at": "2026-12-08T21:46:29Z",
       "in_snapshot": true
     },
     "3018": {
@@ -9682,11 +9682,11 @@
       "name": "亞光",
       "industry": "光電業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:48Z",
+      "last_succeeded_at": "2026-12-08T21:55:57Z",
       "in_snapshot": true
     },
     "3021": {
@@ -9706,11 +9706,11 @@
       "name": "威強電",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:47:32Z",
+      "last_succeeded_at": "2026-12-08T21:58:32Z",
       "in_snapshot": true
     },
     "3023": {
@@ -9718,11 +9718,11 @@
       "name": "信邦",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:46Z",
+      "last_succeeded_at": "2026-12-08T21:49:26Z",
       "in_snapshot": true
     },
     "3024": {
@@ -9730,11 +9730,11 @@
       "name": "憶聲",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:55Z",
+      "last_succeeded_at": "2026-12-08T21:55:36Z",
       "in_snapshot": true
     },
     "3025": {
@@ -9754,11 +9754,11 @@
       "name": "禾伸堂",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:34Z",
+      "last_succeeded_at": "2026-12-08T21:49:18Z",
       "in_snapshot": true
     },
     "3027": {
@@ -9778,11 +9778,11 @@
       "name": "增你強",
       "industry": "電子通路業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:35Z",
+      "last_succeeded_at": "2026-12-08T21:49:20Z",
       "in_snapshot": true
     },
     "3029": {
@@ -9790,11 +9790,11 @@
       "name": "零壹",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:46:34Z",
+      "last_succeeded_at": "2026-12-08T21:57:50Z",
       "in_snapshot": true
     },
     "3030": {
@@ -9802,11 +9802,11 @@
       "name": "德律",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:37Z",
+      "last_succeeded_at": "2026-12-08T21:48:32Z",
       "in_snapshot": true
     },
     "3031": {
@@ -9814,11 +9814,11 @@
       "name": "佰鴻",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:31Z",
+      "last_succeeded_at": "2026-12-08T21:48:25Z",
       "in_snapshot": true
     },
     "3032": {
@@ -9838,11 +9838,11 @@
       "name": "威健",
       "industry": "電子通路業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:38Z",
+      "last_succeeded_at": "2026-12-08T21:54:57Z",
       "in_snapshot": true
     },
     "3034": {
@@ -9850,11 +9850,11 @@
       "name": "聯詠",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:03Z",
+      "last_succeeded_at": "2026-12-08T21:55:44Z",
       "in_snapshot": true
     },
     "3035": {
@@ -9862,11 +9862,11 @@
       "name": "智原",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:42:42Z",
+      "last_succeeded_at": "2026-12-08T21:55:24Z",
       "in_snapshot": true
     },
     "3036": {
@@ -9874,11 +9874,11 @@
       "name": "文曄",
       "industry": "電子通路業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:30Z",
+      "last_succeeded_at": "2026-12-08T21:46:17Z",
       "in_snapshot": true
     },
     "3037": {
@@ -9886,11 +9886,11 @@
       "name": "欣興",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:41Z",
+      "last_succeeded_at": "2026-12-08T21:48:36Z",
       "in_snapshot": true
     },
     "3038": {
@@ -9910,11 +9910,11 @@
       "name": "遠見",
       "industry": "其他",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:48:05Z",
+      "last_succeeded_at": "2026-12-08T21:58:40Z",
       "in_snapshot": true
     },
     "3041": {
@@ -9922,11 +9922,11 @@
       "name": "揚智",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:47:19Z",
+      "last_succeeded_at": "2026-12-08T21:58:30Z",
       "in_snapshot": true
     },
     "3042": {
@@ -9934,11 +9934,11 @@
       "name": "晶技",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:29Z",
+      "last_succeeded_at": "2026-12-08T21:48:23Z",
       "in_snapshot": true
     },
     "3043": {
@@ -9958,11 +9958,11 @@
       "name": "健鼎",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:30Z",
+      "last_succeeded_at": "2026-12-08T21:49:13Z",
       "in_snapshot": true
     },
     "3045": {
@@ -9970,11 +9970,11 @@
       "name": "台灣大",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:40:38Z",
+      "last_succeeded_at": "2026-12-08T21:51:08Z",
       "in_snapshot": true
     },
     "3046": {
@@ -9994,11 +9994,11 @@
       "name": "訊舟",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:46:53Z",
+      "last_succeeded_at": "2026-12-08T21:58:28Z",
       "in_snapshot": true
     },
     "3048": {
@@ -10006,11 +10006,11 @@
       "name": "益登",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:46Z",
+      "last_succeeded_at": "2026-12-08T21:46:33Z",
       "in_snapshot": true
     },
     "3049": {
@@ -10018,11 +10018,11 @@
       "name": "精金",
       "industry": "光電業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:21Z",
+      "last_succeeded_at": "2026-12-08T21:48:15Z",
       "in_snapshot": true
     },
     "3050": {
@@ -10030,11 +10030,11 @@
       "name": "鈺德",
       "industry": "光電業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:46:36Z",
+      "last_succeeded_at": "2026-12-08T21:57:52Z",
       "in_snapshot": true
     },
     "3051": {
@@ -10042,11 +10042,11 @@
       "name": "力特",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:46:38Z",
+      "last_succeeded_at": "2026-12-08T21:57:54Z",
       "in_snapshot": true
     },
     "3052": {
@@ -10078,11 +10078,11 @@
       "name": "蔚華科",
       "industry": "電子通路業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:31Z",
+      "last_succeeded_at": "2026-12-08T21:57:30Z",
       "in_snapshot": true
     },
     "3056": {
@@ -10090,11 +10090,11 @@
       "name": "富華新",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:44:25Z",
+      "last_succeeded_at": "2026-12-08T21:56:37Z",
       "in_snapshot": true
     },
     "3057": {
@@ -10126,11 +10126,11 @@
       "name": "華晶科",
       "industry": "光電業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:42Z",
+      "last_succeeded_at": "2026-12-08T21:55:52Z",
       "in_snapshot": true
     },
     "3060": {
@@ -10138,11 +10138,11 @@
       "name": "銘異",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:45:04Z",
+      "last_succeeded_at": "2026-12-08T21:56:43Z",
       "in_snapshot": true
     },
     "3062": {
@@ -10150,11 +10150,11 @@
       "name": "建漢",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:41:50Z",
+      "last_succeeded_at": "2026-12-08T21:53:36Z",
       "in_snapshot": true
     },
     "3064": {
@@ -10294,11 +10294,11 @@
       "name": "日電貿",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:40Z",
+      "last_succeeded_at": "2026-12-08T21:46:27Z",
       "in_snapshot": true
     },
     "3092": {
@@ -10330,11 +10330,11 @@
       "name": "聯傑",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:40Z",
+      "last_succeeded_at": "2026-12-08T21:55:50Z",
       "in_snapshot": true
     },
     "3095": {
@@ -10450,11 +10450,11 @@
       "name": "凌航",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:44Z",
+      "last_succeeded_at": "2026-12-08T21:48:38Z",
       "in_snapshot": true
     },
     "3138": {
@@ -10462,11 +10462,11 @@
       "name": "耀登",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:14Z",
+      "last_succeeded_at": "2026-12-08T21:49:09Z",
       "in_snapshot": true
     },
     "3141": {
@@ -10498,11 +10498,11 @@
       "name": "正達",
       "industry": "光電業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:45Z",
+      "last_succeeded_at": "2026-12-08T21:55:54Z",
       "in_snapshot": true
     },
     "3150": {
@@ -10582,11 +10582,11 @@
       "name": "大量",
       "industry": "電機機械",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:48Z",
+      "last_succeeded_at": "2026-12-08T21:46:35Z",
       "in_snapshot": true
     },
     "3168": {
@@ -10666,11 +10666,11 @@
       "name": "景碩",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:25Z",
+      "last_succeeded_at": "2026-12-08T21:48:19Z",
       "in_snapshot": true
     },
     "3191": {
@@ -10726,11 +10726,11 @@
       "name": "全科",
       "industry": "電子通路業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:32Z",
+      "last_succeeded_at": "2026-12-08T21:46:19Z",
       "in_snapshot": true
     },
     "3211": {
@@ -10882,11 +10882,11 @@
       "name": "緯創",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:36Z",
+      "last_succeeded_at": "2026-12-08T21:46:23Z",
       "in_snapshot": true
     },
     "3232": {
@@ -11062,11 +11062,11 @@
       "name": "微端",
       "industry": "其他電子類",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:03Z",
+      "last_succeeded_at": "2026-12-08T21:47:31Z",
       "in_snapshot": true
     },
     "3287": {
@@ -11182,11 +11182,11 @@
       "name": "昇貿",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:28Z",
+      "last_succeeded_at": "2026-12-08T21:49:11Z",
       "in_snapshot": true
     },
     "3306": {
@@ -11230,11 +11230,11 @@
       "name": "閎暉",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:48:18Z",
+      "last_succeeded_at": "2026-12-08T21:58:42Z",
       "in_snapshot": true
     },
     "3312": {
@@ -11242,11 +11242,11 @@
       "name": "弘憶股",
       "industry": "電子通路業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:44:23Z",
+      "last_succeeded_at": "2026-12-08T21:56:35Z",
       "in_snapshot": true
     },
     "3313": {
@@ -11506,11 +11506,11 @@
       "name": "新日興",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:43:05Z",
+      "last_succeeded_at": "2026-12-08T21:55:46Z",
       "in_snapshot": true
     },
     "3379": {
@@ -11530,11 +11530,11 @@
       "name": "明泰",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:35Z",
+      "last_succeeded_at": "2026-12-08T21:48:29Z",
       "in_snapshot": true
     },
     "3388": {
@@ -11578,11 +11578,11 @@
       "name": "玉晶光",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:43Z",
+      "last_succeeded_at": "2026-12-08T21:49:24Z",
       "in_snapshot": true
     },
     "3413": {
@@ -11710,11 +11710,11 @@
       "name": "創意",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:39:51Z",
+      "last_succeeded_at": "2026-12-08T21:49:28Z",
       "in_snapshot": true
     },
     "3444": {
@@ -11746,11 +11746,11 @@
       "name": "聯鈞",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:28Z",
+      "last_succeeded_at": "2026-12-08T21:46:15Z",
       "in_snapshot": true
     },
     "3455": {
@@ -11818,11 +11818,11 @@
       "name": "群創",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:19Z",
+      "last_succeeded_at": "2026-12-08T21:48:13Z",
       "in_snapshot": true
     },
     "3483": {
@@ -11950,11 +11950,11 @@
       "name": "揚明光",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:44Z",
+      "last_succeeded_at": "2026-12-08T21:46:31Z",
       "in_snapshot": true
     },
     "3508": {
@@ -12382,11 +12382,11 @@
       "name": "山太士",
       "industry": "",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:35:59Z",
+      "last_succeeded_at": "2026-12-08T21:45:50Z",
       "in_snapshot": true
     },
     "3567": {
@@ -18046,11 +18046,11 @@
       "name": "訊達電腦",
       "industry": "資訊服務業",
       "freshness": {
-        "days_old": 6,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-02T07:56:43Z",
+      "last_succeeded_at": "2026-12-08T21:58:46Z",
       "in_snapshot": true
     },
     "6141": {
@@ -18058,11 +18058,11 @@
       "name": "柏承",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 14,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-11-24T20:45:19Z",
+      "last_succeeded_at": "2026-12-08T21:58:48Z",
       "in_snapshot": true
     },
     "6142": {
@@ -18118,11 +18118,11 @@
       "name": "頎邦",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 14,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-11-24T20:45:21Z",
+      "last_succeeded_at": "2026-12-08T21:58:50Z",
       "in_snapshot": true
     },
     "6148": {
@@ -18130,11 +18130,11 @@
       "name": "驊宏資",
       "industry": "資訊服務業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:30:22Z",
+      "last_succeeded_at": "2026-12-08T21:58:52Z",
       "in_snapshot": true
     },
     "6150": {
@@ -18142,11 +18142,11 @@
       "name": "撼訊",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:30:30Z",
+      "last_succeeded_at": "2026-12-08T21:58:54Z",
       "in_snapshot": true
     },
     "6151": {
@@ -18166,11 +18166,11 @@
       "name": "百一",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:30:32Z",
+      "last_succeeded_at": "2026-12-08T21:58:56Z",
       "in_snapshot": true
     },
     "6153": {
@@ -18178,11 +18178,11 @@
       "name": "嘉聯益",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:30:34Z",
+      "last_succeeded_at": "2026-12-08T21:59:28Z",
       "in_snapshot": true
     },
     "6154": {
@@ -18202,11 +18202,11 @@
       "name": "鈞寶",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:30:50Z",
+      "last_succeeded_at": "2026-12-08T21:59:30Z",
       "in_snapshot": true
     },
     "6156": {
@@ -18214,11 +18214,11 @@
       "name": "松上",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:30:52Z",
+      "last_succeeded_at": "2026-12-08T21:59:32Z",
       "in_snapshot": true
     },
     "6158": {
@@ -18262,11 +18262,11 @@
       "name": "華電網",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:05Z",
+      "last_succeeded_at": "2026-12-08T21:59:35Z",
       "in_snapshot": true
     },
     "6164": {
@@ -18298,11 +18298,11 @@
       "name": "凌華",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:20Z",
+      "last_succeeded_at": "2026-12-08T21:59:37Z",
       "in_snapshot": true
     },
     "6167": {
@@ -18322,11 +18322,11 @@
       "name": "宏齊",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:22Z",
+      "last_succeeded_at": "2026-12-08T21:59:39Z",
       "in_snapshot": true
     },
     "6169": {
@@ -18370,11 +18370,11 @@
       "name": "信昌電",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:24Z",
+      "last_succeeded_at": "2026-12-08T21:59:41Z",
       "in_snapshot": true
     },
     "6174": {
@@ -18382,11 +18382,11 @@
       "name": "安碁",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:27Z",
+      "last_succeeded_at": "2026-12-08T21:59:43Z",
       "in_snapshot": true
     },
     "6175": {
@@ -18394,11 +18394,11 @@
       "name": "立敦",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:29Z",
+      "last_succeeded_at": "2026-12-08T21:59:45Z",
       "in_snapshot": true
     },
     "6176": {
@@ -18406,11 +18406,11 @@
       "name": "瑞儀",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:31Z",
+      "last_succeeded_at": "2026-12-08T21:59:47Z",
       "in_snapshot": true
     },
     "6177": {
@@ -18418,11 +18418,11 @@
       "name": "達麗",
       "industry": "建材營造",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:33Z",
+      "last_succeeded_at": "2026-12-08T21:59:49Z",
       "in_snapshot": true
     },
     "6179": {
@@ -18430,11 +18430,11 @@
       "name": "亞通",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:35Z",
+      "last_succeeded_at": "2026-12-08T21:59:51Z",
       "in_snapshot": true
     },
     "6180": {
@@ -18454,11 +18454,11 @@
       "name": "合晶",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:37Z",
+      "last_succeeded_at": "2026-12-08T21:59:53Z",
       "in_snapshot": true
     },
     "6183": {
@@ -18514,11 +18514,11 @@
       "name": "萬潤",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:39Z",
+      "last_succeeded_at": "2026-12-08T21:59:56Z",
       "in_snapshot": true
     },
     "6188": {
@@ -18526,11 +18526,11 @@
       "name": "廣明",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:41Z",
+      "last_succeeded_at": "2026-12-08T21:59:58Z",
       "in_snapshot": true
     },
     "6189": {
@@ -18550,11 +18550,11 @@
       "name": "萬泰科",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:55Z",
+      "last_succeeded_at": "2026-12-08T22:00:28Z",
       "in_snapshot": true
     },
     "6191": {
@@ -18562,11 +18562,11 @@
       "name": "精成科",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:57Z",
+      "last_succeeded_at": "2026-12-08T22:00:30Z",
       "in_snapshot": true
     },
     "6192": {
@@ -18610,11 +18610,11 @@
       "name": "帆宣",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:31:59Z",
+      "last_succeeded_at": "2026-12-08T22:00:32Z",
       "in_snapshot": true
     },
     "6197": {
@@ -18622,11 +18622,11 @@
       "name": "佳必琪",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:13Z",
+      "last_succeeded_at": "2026-12-08T22:00:34Z",
       "in_snapshot": true
     },
     "6198": {
@@ -18646,11 +18646,11 @@
       "name": "天品",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:15Z",
+      "last_succeeded_at": "2026-12-08T22:00:36Z",
       "in_snapshot": true
     },
     "6201": {
@@ -18670,11 +18670,11 @@
       "name": "盛群",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:18Z",
+      "last_succeeded_at": "2026-12-08T22:00:38Z",
       "in_snapshot": true
     },
     "6203": {
@@ -18718,11 +18718,11 @@
       "name": "飛捷",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:20Z",
+      "last_succeeded_at": "2026-12-08T22:00:40Z",
       "in_snapshot": true
     },
     "6207": {
@@ -18730,11 +18730,11 @@
       "name": "雷科",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:22Z",
+      "last_succeeded_at": "2026-12-08T22:00:42Z",
       "in_snapshot": true
     },
     "6208": {
@@ -18754,11 +18754,11 @@
       "name": "今國光",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:24Z",
+      "last_succeeded_at": "2026-12-08T22:00:44Z",
       "in_snapshot": true
     },
     "6210": {
@@ -18790,11 +18790,11 @@
       "name": "聯茂",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:31Z",
+      "last_succeeded_at": "2026-12-08T22:00:46Z",
       "in_snapshot": true
     },
     "6214": {
@@ -18802,11 +18802,11 @@
       "name": "精誠",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:33Z",
+      "last_succeeded_at": "2026-12-08T22:00:48Z",
       "in_snapshot": true
     },
     "6215": {
@@ -18814,11 +18814,11 @@
       "name": "和椿",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:46Z",
+      "last_succeeded_at": "2026-12-08T22:00:50Z",
       "in_snapshot": true
     },
     "6216": {
@@ -18838,11 +18838,11 @@
       "name": "中探針",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:32:48Z",
+      "last_succeeded_at": "2026-12-08T22:00:52Z",
       "in_snapshot": true
     },
     "6218": {
@@ -18850,11 +18850,11 @@
       "name": "豪勉",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:03Z",
+      "last_succeeded_at": "2026-12-08T22:00:54Z",
       "in_snapshot": true
     },
     "6219": {
@@ -18886,11 +18886,11 @@
       "name": "晉泰",
       "industry": "資訊服務業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:05Z",
+      "last_succeeded_at": "2026-12-08T22:00:56Z",
       "in_snapshot": true
     },
     "6222": {
@@ -18910,11 +18910,11 @@
       "name": "旺矽",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:07Z",
+      "last_succeeded_at": "2026-12-08T22:01:40Z",
       "in_snapshot": true
     },
     "6224": {
@@ -18946,11 +18946,11 @@
       "name": "光鼎",
       "industry": "光電業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:09Z",
+      "last_succeeded_at": "2026-12-08T22:01:42Z",
       "in_snapshot": true
     },
     "6227": {
@@ -19018,11 +19018,11 @@
       "name": "旺玖",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:22Z",
+      "last_succeeded_at": "2026-12-08T22:01:44Z",
       "in_snapshot": true
     },
     "6234": {
@@ -19030,11 +19030,11 @@
       "name": "高僑",
       "industry": "光電業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:35Z",
+      "last_succeeded_at": "2026-12-08T22:01:46Z",
       "in_snapshot": true
     },
     "6235": {
@@ -19078,11 +19078,11 @@
       "name": "力成",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:37Z",
+      "last_succeeded_at": "2026-12-08T22:01:48Z",
       "in_snapshot": true
     },
     "6240": {
@@ -19138,11 +19138,11 @@
       "name": "茂迪",
       "industry": "光電業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:41Z",
+      "last_succeeded_at": "2026-12-08T22:01:50Z",
       "in_snapshot": true
     },
     "6245": {
@@ -19150,11 +19150,11 @@
       "name": "立端",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:43Z",
+      "last_succeeded_at": "2026-12-08T22:01:52Z",
       "in_snapshot": true
     },
     "6246": {
@@ -19186,11 +19186,11 @@
       "name": "矽格",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:46Z",
+      "last_succeeded_at": "2026-12-08T22:01:55Z",
       "in_snapshot": true
     },
     "6259": {
@@ -19246,11 +19246,11 @@
       "name": "方土昶",
       "industry": "電子通路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:47Z",
+      "last_succeeded_at": "2026-12-08T22:01:57Z",
       "in_snapshot": true
     },
     "6266": {
@@ -19270,11 +19270,11 @@
       "name": "台郡",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:50Z",
+      "last_succeeded_at": "2026-12-08T22:01:59Z",
       "in_snapshot": true
     },
     "6270": {
@@ -19294,11 +19294,11 @@
       "name": "同欣電",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:52Z",
+      "last_succeeded_at": "2026-12-08T22:02:01Z",
       "in_snapshot": true
     },
     "6272": {
@@ -19318,11 +19318,11 @@
       "name": "台燿",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:54Z",
+      "last_succeeded_at": "2026-12-08T22:02:03Z",
       "in_snapshot": true
     },
     "6275": {
@@ -19366,11 +19366,11 @@
       "name": "台表科",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:33:58Z",
+      "last_succeeded_at": "2026-12-08T22:02:05Z",
       "in_snapshot": true
     },
     "6279": {
@@ -19402,11 +19402,11 @@
       "name": "康舒",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:00Z",
+      "last_succeeded_at": "2026-12-08T22:02:07Z",
       "in_snapshot": true
     },
     "6283": {
@@ -19426,11 +19426,11 @@
       "name": "佳邦",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:02Z",
+      "last_succeeded_at": "2026-12-08T22:02:09Z",
       "in_snapshot": true
     },
     "6285": {
@@ -19438,11 +19438,11 @@
       "name": "啟碁",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:04Z",
+      "last_succeeded_at": "2026-12-08T22:02:28Z",
       "in_snapshot": true
     },
     "6290": {
@@ -19450,11 +19450,11 @@
       "name": "良維",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:06Z",
+      "last_succeeded_at": "2026-12-08T22:02:30Z",
       "in_snapshot": true
     },
     "6291": {
@@ -19534,11 +19534,11 @@
       "name": "群電",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:38Z",
+      "last_succeeded_at": "2026-12-08T22:02:32Z",
       "in_snapshot": true
     },
     "6414": {
@@ -19546,11 +19546,11 @@
       "name": "樺漢",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:41Z",
+      "last_succeeded_at": "2026-12-08T22:02:34Z",
       "in_snapshot": true
     },
     "6415": {
@@ -19558,11 +19558,11 @@
       "name": "矽力*-KY",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:44Z",
+      "last_succeeded_at": "2026-12-08T22:02:36Z",
       "in_snapshot": true
     },
     "6416": {
@@ -19570,11 +19570,11 @@
       "name": "瑞祺電通",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:46Z",
+      "last_succeeded_at": "2026-12-08T22:02:38Z",
       "in_snapshot": true
     },
     "6417": {
@@ -19594,11 +19594,11 @@
       "name": "詠昇",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:48Z",
+      "last_succeeded_at": "2026-12-08T22:02:40Z",
       "in_snapshot": true
     },
     "6419": {
@@ -19630,11 +19630,11 @@
       "name": "易發",
       "industry": "電機機械",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:51Z",
+      "last_succeeded_at": "2026-12-08T22:02:42Z",
       "in_snapshot": true
     },
     "6426": {
@@ -19642,11 +19642,11 @@
       "name": "統新",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:53Z",
+      "last_succeeded_at": "2026-12-08T22:02:44Z",
       "in_snapshot": true
     },
     "6431": {
@@ -19690,11 +19690,11 @@
       "name": "迅得",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:34:56Z",
+      "last_succeeded_at": "2026-12-08T22:02:46Z",
       "in_snapshot": true
     },
     "6441": {
@@ -19714,11 +19714,11 @@
       "name": "光聖",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:21Z",
+      "last_succeeded_at": "2026-12-08T22:02:48Z",
       "in_snapshot": true
     },
     "6443": {
@@ -19726,11 +19726,11 @@
       "name": "元晶",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:24Z",
+      "last_succeeded_at": "2026-12-08T22:02:50Z",
       "in_snapshot": true
     },
     "6446": {
@@ -19738,11 +19738,11 @@
       "name": "藥華藥",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:27Z",
+      "last_succeeded_at": "2026-12-08T22:02:52Z",
       "in_snapshot": true
     },
     "6449": {
@@ -19750,11 +19750,11 @@
       "name": "鈺邦",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:29Z",
+      "last_succeeded_at": "2026-12-08T22:02:54Z",
       "in_snapshot": true
     },
     "6451": {
@@ -19762,11 +19762,11 @@
       "name": "訊芯-KY",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:31Z",
+      "last_succeeded_at": "2026-12-08T22:02:56Z",
       "in_snapshot": true
     },
     "6456": {
@@ -19774,11 +19774,11 @@
       "name": "GIS-KY",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:37Z",
+      "last_succeeded_at": "2026-12-08T22:03:28Z",
       "in_snapshot": true
     },
     "6461": {
@@ -19798,11 +19798,11 @@
       "name": "神盾",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:39Z",
+      "last_succeeded_at": "2026-12-08T22:03:31Z",
       "in_snapshot": true
     },
     "6464": {
@@ -19834,12 +19834,12 @@
       "name": "泰合",
       "industry": "",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:42Z",
-      "in_snapshot": false
+      "last_succeeded_at": "2026-12-08T22:03:33Z",
+      "in_snapshot": true
     },
     "6469": {
       "symbol": "6469",
@@ -19870,11 +19870,11 @@
       "name": "保瑞",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:44Z",
+      "last_succeeded_at": "2026-12-08T22:03:35Z",
       "in_snapshot": true
     },
     "6474": {
@@ -19942,11 +19942,11 @@
       "name": "環球晶",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:50Z",
+      "last_succeeded_at": "2026-12-08T22:03:37Z",
       "in_snapshot": true
     },
     "6491": {
@@ -20038,11 +20038,11 @@
       "name": "台塑化",
       "industry": "油電燃氣業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:52Z",
+      "last_succeeded_at": "2026-12-08T22:03:39Z",
       "in_snapshot": true
     },
     "6506": {
@@ -20074,11 +20074,11 @@
       "name": "聚和",
       "industry": "化學工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:54Z",
+      "last_succeeded_at": "2026-12-08T22:03:41Z",
       "in_snapshot": true
     },
     "6510": {
@@ -20086,11 +20086,11 @@
       "name": "精測",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:35:57Z",
+      "last_succeeded_at": "2026-12-08T22:03:43Z",
       "in_snapshot": true
     },
     "6512": {
@@ -20110,11 +20110,11 @@
       "name": "穎崴",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:02Z",
+      "last_succeeded_at": "2026-12-08T22:03:46Z",
       "in_snapshot": true
     },
     "6516": {
@@ -20158,11 +20158,11 @@
       "name": "捷敏-KY",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:04Z",
+      "last_succeeded_at": "2026-12-08T22:03:48Z",
       "in_snapshot": true
     },
     "6526": {
@@ -20170,11 +20170,11 @@
       "name": "達發",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:07Z",
+      "last_succeeded_at": "2026-12-08T22:03:50Z",
       "in_snapshot": true
     },
     "6527": {
@@ -20206,11 +20206,11 @@
       "name": "愛普*",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:10Z",
+      "last_succeeded_at": "2026-12-08T22:03:52Z",
       "in_snapshot": true
     },
     "6532": {
@@ -20218,11 +20218,11 @@
       "name": "瑞耘",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:12Z",
+      "last_succeeded_at": "2026-12-08T22:03:54Z",
       "in_snapshot": true
     },
     "6533": {
@@ -20230,11 +20230,11 @@
       "name": "晶心科",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:14Z",
+      "last_succeeded_at": "2026-12-08T22:03:56Z",
       "in_snapshot": true
     },
     "6534": {
@@ -20266,11 +20266,11 @@
       "name": "倉和",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:16Z",
+      "last_succeeded_at": "2026-12-08T22:04:12Z",
       "in_snapshot": true
     },
     "6541": {
@@ -20314,11 +20314,11 @@
       "name": "高端疫苗",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:41Z",
+      "last_succeeded_at": "2026-12-08T22:04:52Z",
       "in_snapshot": true
     },
     "6548": {
@@ -20326,11 +20326,11 @@
       "name": "長科*",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:43Z",
+      "last_succeeded_at": "2026-12-08T22:04:54Z",
       "in_snapshot": true
     },
     "6550": {
@@ -20338,11 +20338,11 @@
       "name": "北極星藥業-KY",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:46Z",
+      "last_succeeded_at": "2026-12-08T22:04:56Z",
       "in_snapshot": true
     },
     "6552": {
@@ -20542,11 +20542,11 @@
       "name": "南俊國際",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:48Z",
+      "last_succeeded_at": "2026-12-08T22:04:58Z",
       "in_snapshot": true
     },
     "6585": {
@@ -20566,11 +20566,11 @@
       "name": "東典光電",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:51Z",
+      "last_succeeded_at": "2026-12-08T22:05:11Z",
       "in_snapshot": true
     },
     "6589": {
@@ -20578,11 +20578,11 @@
       "name": "台康生技",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:53Z",
+      "last_succeeded_at": "2026-12-08T22:05:13Z",
       "in_snapshot": true
     },
     "6590": {
@@ -20590,11 +20590,11 @@
       "name": "普鴻",
       "industry": "資訊服務業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:56Z",
+      "last_succeeded_at": "2026-12-08T22:05:28Z",
       "in_snapshot": true
     },
     "6591": {
@@ -20674,11 +20674,11 @@
       "name": "富強鑫",
       "industry": "電機機械",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:36:58Z",
+      "last_succeeded_at": "2026-12-08T22:05:41Z",
       "in_snapshot": true
     },
     "6605": {
@@ -20710,11 +20710,11 @@
       "name": "瀧澤科",
       "industry": "電機機械",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:37:27Z",
+      "last_succeeded_at": "2026-12-08T22:05:43Z",
       "in_snapshot": true
     },
     "6612": {
@@ -20746,11 +20746,11 @@
       "name": "資拓宏宇",
       "industry": "數位雲端",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:37:29Z",
+      "last_succeeded_at": "2026-12-08T22:05:56Z",
       "in_snapshot": true
     },
     "6615": {
@@ -20782,11 +20782,11 @@
       "name": "共信-KY",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:37:33Z",
+      "last_succeeded_at": "2026-12-08T22:06:09Z",
       "in_snapshot": true
     },
     "6620": {
@@ -20794,11 +20794,11 @@
       "name": "漢達",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:37:36Z",
+      "last_succeeded_at": "2026-12-08T22:06:21Z",
       "in_snapshot": true
     },
     "6624": {
@@ -21046,11 +21046,11 @@
       "name": "中揚光",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:37:42Z",
+      "last_succeeded_at": "2026-12-08T22:06:24Z",
       "in_snapshot": true
     },
     "6669": {
@@ -21058,11 +21058,11 @@
       "name": "緯穎",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:37:44Z",
+      "last_succeeded_at": "2026-12-08T22:06:25Z",
       "in_snapshot": true
     },
     "6670": {
@@ -21094,11 +21094,11 @@
       "name": "騰輝電子-KY",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:37:46Z",
+      "last_succeeded_at": "2026-12-08T22:06:27Z",
       "in_snapshot": true
     },
     "6674": {
@@ -21142,11 +21142,11 @@
       "name": "雍智科技",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:37:59Z",
+      "last_succeeded_at": "2026-12-08T22:06:29Z",
       "in_snapshot": true
     },
     "6684": {
@@ -21166,11 +21166,11 @@
       "name": "伊雲谷",
       "industry": "數位雲端",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:38:01Z",
+      "last_succeeded_at": "2026-12-08T22:06:31Z",
       "in_snapshot": true
     },
     "6690": {
@@ -21178,11 +21178,11 @@
       "name": "安碁資訊",
       "industry": "數位雲端類",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:38:14Z",
+      "last_succeeded_at": "2026-12-08T22:06:33Z",
       "in_snapshot": true
     },
     "6691": {
@@ -21190,11 +21190,11 @@
       "name": "洋基工程",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:38:16Z",
+      "last_succeeded_at": "2026-12-08T22:06:35Z",
       "in_snapshot": true
     },
     "6692": {
@@ -21214,11 +21214,11 @@
       "name": "廣閎科",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:38:29Z",
+      "last_succeeded_at": "2026-12-08T22:06:38Z",
       "in_snapshot": true
     },
     "6695": {
@@ -21226,11 +21226,11 @@
       "name": "芯鼎",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:38:31Z",
+      "last_succeeded_at": "2026-12-08T22:06:40Z",
       "in_snapshot": true
     },
     "6697": {
@@ -21238,11 +21238,11 @@
       "name": "東捷資訊",
       "industry": "資訊服務業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:38:33Z",
+      "last_succeeded_at": "2026-12-08T22:06:41Z",
       "in_snapshot": true
     },
     "6698": {
@@ -21274,11 +21274,11 @@
       "name": "惠特",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:38:46Z",
+      "last_succeeded_at": "2026-12-08T22:06:43Z",
       "in_snapshot": true
     },
     "6708": {
@@ -21286,11 +21286,11 @@
       "name": "天擎",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:39:00Z",
+      "last_succeeded_at": "2026-12-08T22:06:45Z",
       "in_snapshot": true
     },
     "6712": {
@@ -21310,11 +21310,11 @@
       "name": "嘉基",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:39:02Z",
+      "last_succeeded_at": "2026-12-08T22:06:47Z",
       "in_snapshot": true
     },
     "6716": {
@@ -21334,11 +21334,11 @@
       "name": "力智",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:39:04Z",
+      "last_succeeded_at": "2026-12-08T22:06:49Z",
       "in_snapshot": true
     },
     "6720": {
@@ -21394,11 +21394,11 @@
       "name": "亞泰金屬",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:39:06Z",
+      "last_succeeded_at": "2026-12-08T22:06:52Z",
       "in_snapshot": true
     },
     "6728": {
@@ -21490,11 +21490,11 @@
       "name": "澤米",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:39:22Z",
+      "last_succeeded_at": "2026-12-08T22:06:54Z",
       "in_snapshot": true
     },
     "6743": {
@@ -21502,11 +21502,11 @@
       "name": "安普新",
       "industry": "其他電子業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:39:24Z",
+      "last_succeeded_at": "2026-12-08T22:07:16Z",
       "in_snapshot": true
     },
     "6751": {
@@ -21514,11 +21514,11 @@
       "name": "智聯服務",
       "industry": "資訊服務業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:39:27Z",
+      "last_succeeded_at": "2026-12-08T22:07:18Z",
       "in_snapshot": true
     },
     "6752": {
@@ -21538,11 +21538,11 @@
       "name": "龍德造船",
       "industry": "航運業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:39:41Z",
+      "last_succeeded_at": "2026-12-08T22:07:30Z",
       "in_snapshot": true
     },
     "6754": {
@@ -21562,11 +21562,11 @@
       "name": "威鋒電子",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:40:06Z",
+      "last_succeeded_at": "2026-12-08T22:07:31Z",
       "in_snapshot": true
     },
     "6757": {
@@ -21574,11 +21574,11 @@
       "name": "台灣虎航",
       "industry": "航運業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:40:09Z",
+      "last_succeeded_at": "2026-12-08T22:07:33Z",
       "in_snapshot": true
     },
     "6761": {
@@ -21646,11 +21646,11 @@
       "name": "力積電",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:21Z",
+      "last_succeeded_at": "2026-12-08T21:46:09Z",
       "in_snapshot": true
     },
     "6771": {
@@ -21694,11 +21694,11 @@
       "name": "視陽",
       "industry": "化學生技醫療",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:40:12Z",
+      "last_succeeded_at": "2026-12-08T22:07:35Z",
       "in_snapshot": true
     },
     "6785": {
@@ -21730,11 +21730,11 @@
       "name": "采鈺",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:40:28Z",
+      "last_succeeded_at": "2026-12-08T22:07:37Z",
       "in_snapshot": true
     },
     "6790": {
@@ -21838,11 +21838,11 @@
       "name": "富世達",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:23Z",
+      "last_succeeded_at": "2026-12-08T21:46:11Z",
       "in_snapshot": true
     },
     "6806": {
@@ -21874,11 +21874,11 @@
       "name": "宏碁資訊",
       "industry": "數位雲端類",
       "freshness": {
-        "days_old": 33,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-11-05T17:54:36Z",
+      "last_succeeded_at": "2026-12-08T22:07:39Z",
       "in_snapshot": true
     },
     "6821": {
@@ -21910,11 +21910,11 @@
       "name": "千附精密",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 55,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-10-14T15:13:17Z",
+      "last_succeeded_at": "2026-12-08T22:07:42Z",
       "in_snapshot": true
     },
     "6830": {
@@ -21922,11 +21922,11 @@
       "name": "汎銓",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:40:30Z",
+      "last_succeeded_at": "2026-12-08T22:07:44Z",
       "in_snapshot": true
     },
     "6831": {
@@ -21946,11 +21946,11 @@
       "name": "天二科技",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:40:32Z",
+      "last_succeeded_at": "2026-12-08T22:07:46Z",
       "in_snapshot": true
     },
     "6835": {
@@ -22150,11 +22150,11 @@
       "name": "騰雲",
       "industry": "數位雲端類",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:40:36Z",
+      "last_succeeded_at": "2026-12-08T22:07:48Z",
       "in_snapshot": true
     },
     "6872": {
@@ -22174,11 +22174,11 @@
       "name": "泓德能源",
       "industry": "綠能環保",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:40:38Z",
+      "last_succeeded_at": "2026-12-08T22:07:50Z",
       "in_snapshot": true
     },
     "6874": {
@@ -22246,11 +22246,11 @@
       "name": "全福生技",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:40:51Z",
+      "last_succeeded_at": "2026-12-08T22:07:52Z",
       "in_snapshot": true
     },
     "6887": {
@@ -22318,11 +22318,11 @@
       "name": "鑽石投資",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:05Z",
+      "last_succeeded_at": "2026-12-08T22:07:54Z",
       "in_snapshot": true
     },
     "6902": {
@@ -22330,11 +22330,11 @@
       "name": "GOGOLOOK",
       "industry": "數位雲端",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:06Z",
+      "last_succeeded_at": "2026-12-08T22:07:56Z",
       "in_snapshot": true
     },
     "6903": {
@@ -22474,11 +22474,11 @@
       "name": "康霈*",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:11Z",
+      "last_succeeded_at": "2026-12-08T22:07:58Z",
       "in_snapshot": true
     },
     "6921": {
@@ -22534,11 +22534,11 @@
       "name": "意藍",
       "industry": "數位雲端類",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:13Z",
+      "last_succeeded_at": "2026-12-08T22:08:30Z",
       "in_snapshot": true
     },
     "6928": {
@@ -22582,11 +22582,11 @@
       "name": "AMAX-KY",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:15Z",
+      "last_succeeded_at": "2026-12-08T22:08:43Z",
       "in_snapshot": true
     },
     "6934": {
@@ -22651,14 +22651,14 @@
     },
     "6949": {
       "symbol": "6949",
-      "name": "沛爾生醫-創",
+      "name": "沛爾*-創",
       "industry": "化學生技醫療",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:19Z",
+      "last_succeeded_at": "2026-12-08T22:08:45Z",
       "in_snapshot": true
     },
     "6951": {
@@ -22750,11 +22750,11 @@
       "name": "奕力-KY",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:23Z",
+      "last_succeeded_at": "2026-12-08T22:08:47Z",
       "in_snapshot": true
     },
     "6965": {
@@ -22846,11 +22846,11 @@
       "name": "富威電力",
       "industry": "綠能環保",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:25Z",
+      "last_succeeded_at": "2026-12-08T22:08:49Z",
       "in_snapshot": true
     },
     "6996": {
@@ -22930,11 +22930,11 @@
       "name": "聯友金屬-創",
       "industry": "創新板股票",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:27Z",
+      "last_succeeded_at": "2026-12-08T22:09:15Z",
       "in_snapshot": true
     },
     "7631": {
@@ -22978,11 +22978,11 @@
       "name": "明遠精密",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:29Z",
+      "last_succeeded_at": "2026-12-08T22:09:17Z",
       "in_snapshot": true
     },
     "7705": {
@@ -23038,11 +23038,11 @@
       "name": "永擎",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:31Z",
+      "last_succeeded_at": "2026-12-08T22:09:30Z",
       "in_snapshot": true
     },
     "7712": {
@@ -23110,11 +23110,11 @@
       "name": "萊德光電-KY",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:33Z",
+      "last_succeeded_at": "2026-12-08T22:09:43Z",
       "in_snapshot": true
     },
     "7718": {
@@ -23362,11 +23362,11 @@
       "name": "中華資安",
       "industry": "數位雲端",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:35Z",
+      "last_succeeded_at": "2026-12-08T22:09:45Z",
       "in_snapshot": true
     },
     "7767": {
@@ -23374,11 +23374,11 @@
       "name": "仁大資訊",
       "industry": "資訊服務業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:41:37Z",
+      "last_succeeded_at": "2026-12-08T22:09:47Z",
       "in_snapshot": true
     },
     "7769": {
@@ -23386,11 +23386,11 @@
       "name": "鴻勁",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:42:09Z",
+      "last_succeeded_at": "2026-12-08T22:09:49Z",
       "in_snapshot": true
     },
     "7770": {
@@ -23422,11 +23422,11 @@
       "name": "能率亞洲",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:42:11Z",
+      "last_succeeded_at": "2026-12-08T22:09:51Z",
       "in_snapshot": true
     },
     "7780": {
@@ -23434,11 +23434,11 @@
       "name": "大研生醫*",
       "industry": "食品工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:42:16Z",
+      "last_succeeded_at": "2026-12-08T22:09:53Z",
       "in_snapshot": true
     },
     "7782": {
@@ -23470,11 +23470,11 @@
       "name": "松川精密",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:42:18Z",
+      "last_succeeded_at": "2026-12-08T22:09:55Z",
       "in_snapshot": true
     },
     "7791": {
@@ -23518,11 +23518,11 @@
       "name": "長廣",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:42:20Z",
+      "last_succeeded_at": "2026-12-08T22:09:57Z",
       "in_snapshot": true
     },
     "7799": {
@@ -23530,11 +23530,11 @@
       "name": "禾榮科",
       "industry": "生技醫療業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:05Z",
+      "last_succeeded_at": "2026-12-08T21:47:34Z",
       "in_snapshot": true
     },
     "7805": {
@@ -23674,11 +23674,11 @@
       "name": "台通",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:42:33Z",
+      "last_succeeded_at": "2026-12-08T22:09:59Z",
       "in_snapshot": true
     },
     "8016": {
@@ -23686,11 +23686,11 @@
       "name": "矽創",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:42:47Z",
+      "last_succeeded_at": "2026-12-08T22:10:01Z",
       "in_snapshot": true
     },
     "8021": {
@@ -23698,11 +23698,11 @@
       "name": "尖點",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:42:49Z",
+      "last_succeeded_at": "2026-12-08T22:10:14Z",
       "in_snapshot": true
     },
     "8024": {
@@ -23722,11 +23722,11 @@
       "name": "鈦昇",
       "industry": "電機機械",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:43:14Z",
+      "last_succeeded_at": "2026-12-08T22:10:16Z",
       "in_snapshot": true
     },
     "8028": {
@@ -23734,11 +23734,11 @@
       "name": "昇陽半導體",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:43:16Z",
+      "last_succeeded_at": "2026-12-08T22:10:18Z",
       "in_snapshot": true
     },
     "8032": {
@@ -23758,11 +23758,11 @@
       "name": "雷虎",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:43:28Z",
+      "last_succeeded_at": "2026-12-08T22:10:31Z",
       "in_snapshot": true
     },
     "8034": {
@@ -23794,11 +23794,11 @@
       "name": "台虹",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:43:30Z",
+      "last_succeeded_at": "2026-12-08T22:10:33Z",
       "in_snapshot": true
     },
     "8040": {
@@ -23806,11 +23806,11 @@
       "name": "九暘",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:43:44Z",
+      "last_succeeded_at": "2026-12-08T22:10:46Z",
       "in_snapshot": true
     },
     "8042": {
@@ -23818,11 +23818,11 @@
       "name": "金山電",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:43:46Z",
+      "last_succeeded_at": "2026-12-08T22:10:48Z",
       "in_snapshot": true
     },
     "8043": {
@@ -23830,11 +23830,11 @@
       "name": "蜜望實",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:21Z",
+      "last_succeeded_at": "2026-12-08T22:10:50Z",
       "in_snapshot": true
     },
     "8044": {
@@ -23866,11 +23866,11 @@
       "name": "南電",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:08Z",
+      "last_succeeded_at": "2026-12-08T21:47:36Z",
       "in_snapshot": true
     },
     "8047": {
@@ -23914,11 +23914,11 @@
       "name": "廣積",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:25Z",
+      "last_succeeded_at": "2026-12-08T22:11:25Z",
       "in_snapshot": true
     },
     "8054": {
@@ -23926,11 +23926,11 @@
       "name": "安國",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:28Z",
+      "last_succeeded_at": "2026-12-08T22:11:39Z",
       "in_snapshot": true
     },
     "8059": {
@@ -23950,11 +23950,11 @@
       "name": "東捷",
       "industry": "光電業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:30Z",
+      "last_succeeded_at": "2026-12-08T22:11:52Z",
       "in_snapshot": true
     },
     "8066": {
@@ -23998,11 +23998,11 @@
       "name": "元太",
       "industry": "光電業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:36:24Z",
+      "last_succeeded_at": "2026-12-08T21:46:13Z",
       "in_snapshot": true
     },
     "8070": {
@@ -24010,11 +24010,11 @@
       "name": "長華*",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:32Z",
+      "last_succeeded_at": "2026-12-08T22:12:05Z",
       "in_snapshot": true
     },
     "8071": {
@@ -24046,11 +24046,11 @@
       "name": "鉅橡",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:47Z",
+      "last_succeeded_at": "2026-12-08T22:12:09Z",
       "in_snapshot": true
     },
     "8076": {
@@ -24142,11 +24142,11 @@
       "name": "宏捷科",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:51Z",
+      "last_succeeded_at": "2026-12-08T22:12:11Z",
       "in_snapshot": true
     },
     "8087": {
@@ -24178,11 +24178,11 @@
       "name": "康全電訊",
       "industry": "通信網路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:53Z",
+      "last_succeeded_at": "2026-12-08T22:12:13Z",
       "in_snapshot": true
     },
     "8091": {
@@ -24226,11 +24226,11 @@
       "name": "擎亞",
       "industry": "電子通路業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:55Z",
+      "last_succeeded_at": "2026-12-08T22:12:15Z",
       "in_snapshot": true
     },
     "8097": {
@@ -24250,11 +24250,11 @@
       "name": "大世科",
       "industry": "資訊服務業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:44:57Z",
+      "last_succeeded_at": "2026-12-08T22:12:17Z",
       "in_snapshot": true
     },
     "8101": {
@@ -24286,11 +24286,11 @@
       "name": "瀚荃",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:00Z",
+      "last_succeeded_at": "2026-12-08T22:12:19Z",
       "in_snapshot": true
     },
     "8104": {
@@ -24310,11 +24310,11 @@
       "name": "凌巨",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:02Z",
+      "last_succeeded_at": "2026-12-08T22:12:21Z",
       "in_snapshot": true
     },
     "8107": {
@@ -24346,11 +24346,11 @@
       "name": "華東",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:06Z",
+      "last_succeeded_at": "2026-12-08T22:12:24Z",
       "in_snapshot": true
     },
     "8111": {
@@ -24358,11 +24358,11 @@
       "name": "立碁",
       "industry": "光電業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:19Z",
+      "last_succeeded_at": "2026-12-08T22:12:26Z",
       "in_snapshot": true
     },
     "8112": {
@@ -24370,11 +24370,11 @@
       "name": "至上",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:24Z",
+      "last_succeeded_at": "2026-12-08T22:12:28Z",
       "in_snapshot": true
     },
     "8114": {
@@ -24406,11 +24406,11 @@
       "name": "福懋科",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:27Z",
+      "last_succeeded_at": "2026-12-08T22:12:30Z",
       "in_snapshot": true
     },
     "8147": {
@@ -24430,11 +24430,11 @@
       "name": "南茂",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:30Z",
+      "last_succeeded_at": "2026-12-08T22:12:32Z",
       "in_snapshot": true
     },
     "8155": {
@@ -24442,11 +24442,11 @@
       "name": "博智",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:32Z",
+      "last_succeeded_at": "2026-12-08T22:12:34Z",
       "in_snapshot": true
     },
     "8162": {
@@ -24466,11 +24466,11 @@
       "name": "達方",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:57Z",
+      "last_succeeded_at": "2026-12-08T22:12:41Z",
       "in_snapshot": true
     },
     "8171": {
@@ -24502,11 +24502,11 @@
       "name": "加高",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:45:59Z",
+      "last_succeeded_at": "2026-12-08T22:12:43Z",
       "in_snapshot": true
     },
     "8183": {
@@ -24538,11 +24538,11 @@
       "name": "勤誠",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:01Z",
+      "last_succeeded_at": "2026-12-08T22:12:45Z",
       "in_snapshot": true
     },
     "8213": {
@@ -24550,11 +24550,11 @@
       "name": "志超",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:10Z",
+      "last_succeeded_at": "2026-12-08T21:47:38Z",
       "in_snapshot": true
     },
     "8215": {
@@ -24562,11 +24562,11 @@
       "name": "明基材",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:11Z",
+      "last_succeeded_at": "2026-12-08T22:12:47Z",
       "in_snapshot": true
     },
     "8222": {
@@ -24586,11 +24586,11 @@
       "name": "巨有科技",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:13Z",
+      "last_succeeded_at": "2026-12-08T22:12:49Z",
       "in_snapshot": true
     },
     "8234": {
@@ -24598,11 +24598,11 @@
       "name": "新漢",
       "industry": "電腦及週邊設備業",
       "freshness": {
-        "days_old": 218,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-05-04T12:03:33Z",
+      "last_succeeded_at": "2026-12-08T22:12:51Z",
       "in_snapshot": true
     },
     "8240": {
@@ -24610,11 +24610,11 @@
       "name": "華宏",
       "industry": "光電業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:15Z",
+      "last_succeeded_at": "2026-12-08T22:12:53Z",
       "in_snapshot": true
     },
     "8249": {
@@ -24646,11 +24646,11 @@
       "name": "富鼎",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:28Z",
+      "last_succeeded_at": "2026-12-08T22:12:55Z",
       "in_snapshot": true
     },
     "8271": {
@@ -24658,11 +24658,11 @@
       "name": "宇瞻",
       "industry": "電子工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:30Z",
+      "last_succeeded_at": "2026-12-08T22:12:57Z",
       "in_snapshot": true
     },
     "8272": {
@@ -24670,11 +24670,11 @@
       "name": "全景軟體",
       "industry": "資訊服務業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:44Z",
+      "last_succeeded_at": "2026-12-08T22:12:59Z",
       "in_snapshot": true
     },
     "8277": {
@@ -24718,11 +24718,11 @@
       "name": "泰藝",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:46Z",
+      "last_succeeded_at": "2026-12-08T22:13:01Z",
       "in_snapshot": true
     },
     "8291": {
@@ -24742,11 +24742,11 @@
       "name": "群聯",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:50Z",
+      "last_succeeded_at": "2026-12-08T22:13:03Z",
       "in_snapshot": true
     },
     "8341": {
@@ -24802,11 +24802,11 @@
       "name": "金居",
       "industry": "電子零組件業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:52Z",
+      "last_succeeded_at": "2026-12-08T22:13:05Z",
       "in_snapshot": true
     },
     "8367": {
@@ -24838,11 +24838,11 @@
       "name": "千附",
       "industry": "半導體業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:14Z",
+      "last_succeeded_at": "2026-12-08T21:48:09Z",
       "in_snapshot": true
     },
     "8390": {
@@ -24934,11 +24934,11 @@
       "name": "大國鋼",
       "industry": "鋼鐵工業",
       "freshness": {
-        "days_old": 1,
-        "level": "warning",
-        "label": "🟡 1天前"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-07T23:38:16Z",
+      "last_succeeded_at": "2026-12-08T21:48:11Z",
       "in_snapshot": true
     },
     "8416": {
@@ -24970,11 +24970,11 @@
       "name": "可寧衛*",
       "industry": "綠能環保",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:54Z",
+      "last_succeeded_at": "2026-12-08T22:13:07Z",
       "in_snapshot": true
     },
     "8423": {
@@ -25030,11 +25030,11 @@
       "name": "匯鑽科",
       "industry": "其他電子類",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:57Z",
+      "last_succeeded_at": "2026-12-08T22:13:09Z",
       "in_snapshot": true
     },
     "8432": {
@@ -25282,11 +25282,11 @@
       "name": "山林水",
       "industry": "綠能環保",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:46:59Z",
+      "last_succeeded_at": "2026-12-08T22:13:41Z",
       "in_snapshot": true
     },
     "8476": {
@@ -25498,11 +25498,11 @@
       "name": "台汽電",
       "industry": "油電燃氣業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:01Z",
+      "last_succeeded_at": "2026-12-08T22:13:43Z",
       "in_snapshot": true
     },
     "8927": {
@@ -25570,11 +25570,11 @@
       "name": "智通*",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:03Z",
+      "last_succeeded_at": "2026-12-08T22:13:45Z",
       "in_snapshot": true
     },
     "8933": {
@@ -25606,11 +25606,11 @@
       "name": "國統",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:05Z",
+      "last_succeeded_at": "2026-12-08T22:13:47Z",
       "in_snapshot": true
     },
     "8937": {
@@ -25678,11 +25678,11 @@
       "name": "高力",
       "industry": "電機機械",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:07Z",
+      "last_succeeded_at": "2026-12-08T22:13:49Z",
       "in_snapshot": true
     },
     "9103": {
@@ -25690,11 +25690,11 @@
       "name": "美德醫療-DR",
       "industry": "存託憑證",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:09Z",
+      "last_succeeded_at": "2026-12-08T22:13:51Z",
       "in_snapshot": true
     },
     "9105": {
@@ -25702,11 +25702,11 @@
       "name": "泰金寶-DR",
       "industry": "存託憑證",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:11Z",
+      "last_succeeded_at": "2026-12-08T22:13:53Z",
       "in_snapshot": true
     },
     "9110": {
@@ -25762,11 +25762,11 @@
       "name": "寶成",
       "industry": "運動休閒",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:13Z",
+      "last_succeeded_at": "2026-12-08T22:13:55Z",
       "in_snapshot": true
     },
     "9905": {
@@ -25798,11 +25798,11 @@
       "name": "統一實",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:30Z",
+      "last_succeeded_at": "2026-12-08T22:13:57Z",
       "in_snapshot": true
     },
     "9908": {
@@ -25822,11 +25822,11 @@
       "name": "豐泰",
       "industry": "運動休閒",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:32Z",
+      "last_succeeded_at": "2026-12-08T22:13:59Z",
       "in_snapshot": true
     },
     "9911": {
@@ -25858,11 +25858,11 @@
       "name": "美利達",
       "industry": "運動休閒",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:38Z",
+      "last_succeeded_at": "2026-12-08T22:14:01Z",
       "in_snapshot": true
     },
     "9917": {
@@ -25906,11 +25906,11 @@
       "name": "巨大",
       "industry": "運動休閒",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:40Z",
+      "last_succeeded_at": "2026-12-08T22:14:03Z",
       "in_snapshot": true
     },
     "9924": {
@@ -26014,11 +26014,11 @@
       "name": "中鼎",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:47Z",
+      "last_succeeded_at": "2026-12-08T22:14:05Z",
       "in_snapshot": true
     },
     "9934": {
@@ -26026,11 +26026,11 @@
       "name": "成霖",
       "industry": "居家生活",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:50Z",
+      "last_succeeded_at": "2026-12-08T22:14:07Z",
       "in_snapshot": true
     },
     "9935": {
@@ -26062,11 +26062,11 @@
       "name": "百和",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:53Z",
+      "last_succeeded_at": "2026-12-08T22:14:09Z",
       "in_snapshot": true
     },
     "9939": {
@@ -26074,11 +26074,11 @@
       "name": "宏全",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:55Z",
+      "last_succeeded_at": "2026-12-08T22:14:41Z",
       "in_snapshot": true
     },
     "9940": {
@@ -26098,11 +26098,11 @@
       "name": "裕融",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:47:57Z",
+      "last_succeeded_at": "2026-12-08T22:14:43Z",
       "in_snapshot": true
     },
     "9942": {
@@ -26146,11 +26146,11 @@
       "name": "潤泰新",
       "industry": "其他",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:48:00Z",
+      "last_succeeded_at": "2026-12-08T22:14:45Z",
       "in_snapshot": true
     },
     "9946": {
@@ -26218,11 +26218,11 @@
       "name": "世紀鋼",
       "industry": "鋼鐵工業",
       "freshness": {
-        "days_old": 5,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-03T12:48:03Z",
+      "last_succeeded_at": "2026-12-08T22:14:47Z",
       "in_snapshot": true
     },
     "9960": {
