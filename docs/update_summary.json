@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0",
   "artifact_kind": "update_summary",
-  "run_id": "20261211T030031Z",
-  "generated_at": "2026-12-11T03:13:07Z",
+  "run_id": "20261212T030035Z",
+  "generated_at": "2026-12-12T03:12:55Z",
   "status": "failed",
   "stats": {
-    "retry_attempts": 12,
+    "retry_attempts": 13,
     "retry_failures": 3,
     "resume_rejected": 0,
     "stock_failures": 0,
-    "provider_wait_seconds": 328.3417036489991
+    "provider_wait_seconds": 347.5230889139998
   },
-  "timestamp": "2026-12-11T03:13:07Z",
+  "timestamp": "2026-12-12T03:12:55Z",
   "update_type": "canslim_export",
   "description": "Primary CANSLIM export publish summary",
   "api_status": {
     "retry_failures": 3,
-    "provider_wait_seconds": 328.3417036489991
+    "provider_wait_seconds": 347.5230889139998
   },
   "data_stats": {
     "total_stocks": 2175,
@@ -177,8 +177,6 @@
   "next_rotation": {
     "batch_index": 1,
     "symbols": [
-      "2486",
-      "2489",
       "2491",
       "2492",
       "2493",
@@ -233,6 +231,7 @@
       "3563",
       "3564",
       "3576",
+      "3580",
       "3581",
       "3583",
       "3596",
@@ -284,6 +283,7 @@
       "4542",
       "4551",
       "4562",
+      "4564",
       "4566",
       "4576",
       "4577",
@@ -314,6 +314,7 @@
       "4934",
       "4938",
       "4939",
+      "4953",
       "4956",
       "4958",
       "4960",
@@ -331,6 +332,7 @@
       "5013",
       "5202",
       "5203",
+      "5213",
       "5230",
       "5243",
       "5285",
@@ -361,6 +363,7 @@
       "5512",
       "5521",
       "5522",
+      "5531",
       "5536",
       "5608",
       "5864",
@@ -368,9 +371,9 @@
       "5876",
       "5880",
       "5904",
-      "6005",
-      "6015",
-      "6016"
+      "5905",
+      "5907",
+      "6005"
     ],
     "retry_symbols": []
   },
