@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
   "artifact_kind": "stock_index",
-  "run_id": "20261212T030035Z",
-  "generated_at": "2026-12-12T03:12:55Z",
-  "last_updated": "2026-12-12T03:12:55Z",
+  "run_id": "20261212T162337Z",
+  "generated_at": "2026-12-12T16:23:37Z",
+  "last_updated": "2026-12-12T16:23:37Z",
   "stocks": {
     "00400A": {
       "symbol": "00400A",
       "name": "主動國泰動能高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00401A": {
@@ -22,11 +22,11 @@
       "name": "主動摩根台灣鑫收",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "0050": {
@@ -34,11 +34,11 @@
       "name": "元大台灣50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "0051": {
@@ -46,11 +46,11 @@
       "name": "元大中型100",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "0052": {
@@ -58,11 +58,11 @@
       "name": "富邦科技",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "0053": {
@@ -70,11 +70,11 @@
       "name": "元大電子",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "0055": {
@@ -82,11 +82,11 @@
       "name": "元大MSCI金融",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "0056": {
@@ -94,11 +94,11 @@
       "name": "元大高股息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "0057": {
@@ -106,11 +106,11 @@
       "name": "富邦摩台",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "0061": {
@@ -118,11 +118,11 @@
       "name": "元大寶滬深",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "006203": {
@@ -130,11 +130,11 @@
       "name": "元大MSCI台灣",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "006204": {
@@ -142,11 +142,11 @@
       "name": "永豐臺灣加權",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "006205": {
@@ -154,11 +154,11 @@
       "name": "富邦上証",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "006206": {
@@ -166,11 +166,11 @@
       "name": "元大上證50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "006207": {
@@ -178,11 +178,11 @@
       "name": "復華滬深(原簡稱:FH滬深)",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "006208": {
@@ -190,11 +190,11 @@
       "name": "富邦台50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00631L": {
@@ -202,11 +202,11 @@
       "name": "元大台灣50正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00632R": {
@@ -214,11 +214,11 @@
       "name": "元大台灣50反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00633L": {
@@ -226,11 +226,11 @@
       "name": "富邦上証正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00634R": {
@@ -238,11 +238,11 @@
       "name": "富邦上証反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00635U": {
@@ -250,11 +250,11 @@
       "name": "期元大S&P黃金",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00636": {
@@ -262,11 +262,11 @@
       "name": "國泰中國A50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00637L": {
@@ -274,11 +274,11 @@
       "name": "元大滬深300正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00638R": {
@@ -286,11 +286,11 @@
       "name": "元大滬深300反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00639": {
@@ -298,11 +298,11 @@
       "name": "富邦深100",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00640L": {
@@ -310,11 +310,11 @@
       "name": "富邦日本正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00641R": {
@@ -322,11 +322,11 @@
       "name": "富邦日本反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00642U": {
@@ -334,11 +334,11 @@
       "name": "期元大S&P石油",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00643": {
@@ -346,11 +346,11 @@
       "name": "群益深証中小",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00645": {
@@ -358,11 +358,11 @@
       "name": "富邦日本",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00646": {
@@ -370,11 +370,11 @@
       "name": "元大S&P500",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00647L": {
@@ -382,11 +382,11 @@
       "name": "元大S&P500正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00648R": {
@@ -394,11 +394,11 @@
       "name": "元大S&P500反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00650L": {
@@ -406,11 +406,11 @@
       "name": "復華香港正2(原簡稱:FH香港正2)",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00651R": {
@@ -418,11 +418,11 @@
       "name": "復華香港反1(原簡稱:FH香港反1)",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00652": {
@@ -430,11 +430,11 @@
       "name": "富邦印度",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00653L": {
@@ -442,11 +442,11 @@
       "name": "富邦印度正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00654R": {
@@ -454,11 +454,11 @@
       "name": "富邦印度反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00655L": {
@@ -466,11 +466,11 @@
       "name": "國泰中國A50正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00656R": {
@@ -478,11 +478,11 @@
       "name": "國泰中國A50反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00657": {
@@ -490,11 +490,11 @@
       "name": "國泰日經225",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00660": {
@@ -502,11 +502,11 @@
       "name": "元大歐洲50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00661": {
@@ -514,11 +514,11 @@
       "name": "元大日經225",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00662": {
@@ -526,11 +526,11 @@
       "name": "富邦NASDAQ",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00663L": {
@@ -538,11 +538,11 @@
       "name": "國泰臺灣加權正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00664R": {
@@ -550,11 +550,11 @@
       "name": "國泰臺灣加權反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00665L": {
@@ -562,11 +562,11 @@
       "name": "富邦恒生國企正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00666R": {
@@ -574,11 +574,11 @@
       "name": "富邦恒生國企反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00668": {
@@ -586,11 +586,11 @@
       "name": "國泰美國道瓊",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00669R": {
@@ -598,11 +598,11 @@
       "name": "國泰美國道瓊反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00670L": {
@@ -610,11 +610,11 @@
       "name": "富邦NASDAQ正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00671R": {
@@ -622,11 +622,11 @@
       "name": "富邦NASDAQ反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00673R": {
@@ -634,11 +634,11 @@
       "name": "期元大S&P原油反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00674R": {
@@ -646,11 +646,11 @@
       "name": "期元大S&P黃金反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00675L": {
@@ -658,11 +658,11 @@
       "name": "富邦臺灣加權正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00676R": {
@@ -670,11 +670,11 @@
       "name": "富邦臺灣加權反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00678": {
@@ -682,11 +682,11 @@
       "name": "群益那斯達克生技(原簡稱:群益NBI生技)",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00680L": {
@@ -694,11 +694,11 @@
       "name": "元大美債20正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00681R": {
@@ -706,11 +706,11 @@
       "name": "元大美債20反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00682U": {
@@ -718,11 +718,11 @@
       "name": "期元大美元指數",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00683L": {
@@ -730,11 +730,11 @@
       "name": "期元大美元指正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00684R": {
@@ -742,11 +742,11 @@
       "name": "期元大美元指反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00685L": {
@@ -754,11 +754,11 @@
       "name": "群益臺灣加權正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00686R": {
@@ -766,11 +766,11 @@
       "name": "群益臺灣加權反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00688L": {
@@ -778,11 +778,11 @@
       "name": "國泰20年美債正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00689R": {
@@ -790,11 +790,11 @@
       "name": "國泰20年美債反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00690": {
@@ -802,11 +802,11 @@
       "name": "兆豐藍籌30",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00692": {
@@ -814,11 +814,11 @@
       "name": "富邦公司治理",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00693U": {
@@ -826,11 +826,11 @@
       "name": "期街口S&P黃豆",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00700": {
@@ -838,11 +838,11 @@
       "name": "富邦恒生國企",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00701": {
@@ -850,11 +850,11 @@
       "name": "國泰股利精選30",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00702": {
@@ -862,11 +862,11 @@
       "name": "國泰標普低波高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00703": {
@@ -874,11 +874,11 @@
       "name": "台新MSCI中國",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00706L": {
@@ -886,11 +886,11 @@
       "name": "期元大S&P日圓正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00707R": {
@@ -898,11 +898,11 @@
       "name": "期元大S&P日圓反1",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00708L": {
@@ -910,11 +910,11 @@
       "name": "期元大S&P黃金正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00709": {
@@ -922,11 +922,11 @@
       "name": "富邦歐洲",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00710B": {
@@ -934,11 +934,11 @@
       "name": "復華彭博非投等債(原簡稱:FH彭博非投等債)",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00711B": {
@@ -946,11 +946,11 @@
       "name": "復華彭博新興債(原簡稱:FH彭博新興債)",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00712": {
@@ -958,11 +958,11 @@
       "name": "復華富時不動產(原簡稱:FH富時不動產)",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00713": {
@@ -970,11 +970,11 @@
       "name": "元大台灣高息低波",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00714": {
@@ -982,11 +982,11 @@
       "name": "群益道瓊美國地產",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00715L": {
@@ -994,11 +994,11 @@
       "name": "期街口布蘭特正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00717": {
@@ -1006,11 +1006,11 @@
       "name": "富邦美國特別股",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00728": {
@@ -1018,11 +1018,11 @@
       "name": "第一金工業30",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00730": {
@@ -1030,11 +1030,11 @@
       "name": "富邦臺灣優質高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00731": {
@@ -1042,11 +1042,11 @@
       "name": "復華富時高息低波(原簡稱:FH富時高息低波)",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00733": {
@@ -1054,11 +1054,11 @@
       "name": "富邦臺灣中小",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00735": {
@@ -1066,11 +1066,11 @@
       "name": "國泰臺韓科技",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00736": {
@@ -1078,11 +1078,11 @@
       "name": "國泰新興市場",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00737": {
@@ -1090,11 +1090,11 @@
       "name": "國泰AI機器人",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00738U": {
@@ -1102,11 +1102,11 @@
       "name": "期元大道瓊白銀",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00739": {
@@ -1114,11 +1114,11 @@
       "name": "元大MSCI A股",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00752": {
@@ -1126,11 +1126,11 @@
       "name": "中信中國50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00753L": {
@@ -1138,11 +1138,11 @@
       "name": "中信中國50正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00757": {
@@ -1150,11 +1150,11 @@
       "name": "統一FANG+",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00762": {
@@ -1162,11 +1162,11 @@
       "name": "元大全球AI",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00763U": {
@@ -1174,11 +1174,11 @@
       "name": "期街口道瓊銅",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00770": {
@@ -1186,11 +1186,11 @@
       "name": "國泰北美科技",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00771": {
@@ -1198,11 +1198,11 @@
       "name": "元大US高息特別股",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00775B": {
@@ -1210,11 +1210,11 @@
       "name": "新光投等債15+",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00783": {
@@ -1222,11 +1222,11 @@
       "name": "富邦中証500",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00830": {
@@ -1234,11 +1234,11 @@
       "name": "國泰費城半導體",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00850": {
@@ -1246,11 +1246,11 @@
       "name": "元大臺灣ESG永續",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00851": {
@@ -1258,11 +1258,11 @@
       "name": "台新全球AI",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00852L": {
@@ -1270,11 +1270,11 @@
       "name": "國泰美國道瓊正2",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00861": {
@@ -1282,11 +1282,11 @@
       "name": "元大全球未來通訊",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00865B": {
@@ -1294,11 +1294,11 @@
       "name": "國泰US短期公債",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00875": {
@@ -1306,11 +1306,11 @@
       "name": "國泰網路資安",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00876": {
@@ -1318,11 +1318,11 @@
       "name": "元大全球5G",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00878": {
@@ -1330,11 +1330,11 @@
       "name": "國泰永續高股息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00881": {
@@ -1342,11 +1342,11 @@
       "name": "國泰台灣科技龍頭",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00882": {
@@ -1354,11 +1354,11 @@
       "name": "中信中國高股息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00885": {
@@ -1366,11 +1366,11 @@
       "name": "富邦越南",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00891": {
@@ -1378,11 +1378,11 @@
       "name": "中信關鍵半導體",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00892": {
@@ -1390,11 +1390,11 @@
       "name": "富邦台灣半導體",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00893": {
@@ -1402,11 +1402,11 @@
       "name": "國泰智能電動車",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00894": {
@@ -1414,11 +1414,11 @@
       "name": "中信小資高價30",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00895": {
@@ -1426,11 +1426,11 @@
       "name": "富邦未來車",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00896": {
@@ -1438,11 +1438,11 @@
       "name": "中信綠能及電動車",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00897": {
@@ -1450,11 +1450,11 @@
       "name": "富邦基因免疫生技",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00898": {
@@ -1462,11 +1462,11 @@
       "name": "國泰基因免疫革命",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00899": {
@@ -1474,11 +1474,11 @@
       "name": "FT潔淨能源",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00900": {
@@ -1486,11 +1486,11 @@
       "name": "富邦特選高股息30",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00901": {
@@ -1498,11 +1498,11 @@
       "name": "永豐智能車供應鏈",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00902": {
@@ -1510,11 +1510,11 @@
       "name": "中信電池及儲能",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00903": {
@@ -1522,11 +1522,11 @@
       "name": "富邦元宇宙",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00904": {
@@ -1534,11 +1534,11 @@
       "name": "新光臺灣半導體30",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00905": {
@@ -1546,11 +1546,11 @@
       "name": "FT臺灣Smart",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00907": {
@@ -1558,11 +1558,11 @@
       "name": "永豐優息存股",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00908": {
@@ -1570,11 +1570,11 @@
       "name": "富邦入息REITs+",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00909": {
@@ -1582,11 +1582,11 @@
       "name": "國泰數位支付服務",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00910": {
@@ -1594,11 +1594,11 @@
       "name": "第一金太空衛星",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00911": {
@@ -1606,11 +1606,11 @@
       "name": "兆豐洲際半導體",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00912": {
@@ -1618,11 +1618,11 @@
       "name": "中信臺灣智慧 50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00913": {
@@ -1630,11 +1630,11 @@
       "name": "兆豐台灣晶圓製造",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00915": {
@@ -1642,11 +1642,11 @@
       "name": "凱基優選高股息30",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00916": {
@@ -1654,11 +1654,11 @@
       "name": "國泰全球品牌50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00917": {
@@ -1666,11 +1666,11 @@
       "name": "中信特選金融",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00918": {
@@ -1678,11 +1678,11 @@
       "name": "大華優利高填息30",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00919": {
@@ -1690,11 +1690,11 @@
       "name": "群益台灣精選高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00920": {
@@ -1702,11 +1702,11 @@
       "name": "富邦ESG綠色電力",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00921": {
@@ -1714,11 +1714,11 @@
       "name": "兆豐龍頭等權重",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00922": {
@@ -1726,11 +1726,11 @@
       "name": "國泰台灣領袖50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00923": {
@@ -1738,11 +1738,11 @@
       "name": "群益台ESG低碳50(原簡稱:群益台灣ESG低碳)",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00924": {
@@ -1750,11 +1750,11 @@
       "name": "復華S&P500成長",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00926": {
@@ -1762,11 +1762,11 @@
       "name": "凱基全球菁英55",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00927": {
@@ -1774,11 +1774,11 @@
       "name": "群益半導體收益",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00929": {
@@ -1786,11 +1786,11 @@
       "name": "復華台灣科技優息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00930": {
@@ -1798,11 +1798,11 @@
       "name": "永豐ESG低碳高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00932": {
@@ -1810,11 +1810,11 @@
       "name": "兆豐永續高息等權",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00934": {
@@ -1822,11 +1822,11 @@
       "name": "中信成長高股息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00935": {
@@ -1834,11 +1834,11 @@
       "name": "野村臺灣新科技50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00936": {
@@ -1846,11 +1846,11 @@
       "name": "台新永續高息中小",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00938": {
@@ -1858,11 +1858,11 @@
       "name": "凱基優選30",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00939": {
@@ -1870,11 +1870,11 @@
       "name": "統一台灣高息動能",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00940": {
@@ -1882,11 +1882,11 @@
       "name": "元大台灣價值高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00941": {
@@ -1894,11 +1894,11 @@
       "name": "中信上游半導體",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00943": {
@@ -1906,11 +1906,11 @@
       "name": "兆豐電子高息等權",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00944": {
@@ -1918,11 +1918,11 @@
       "name": "野村趨勢動能高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00945B": {
@@ -1930,11 +1930,11 @@
       "name": "凱基美國非投等債",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00946": {
@@ -1942,11 +1942,11 @@
       "name": "群益科技高息成長",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00947": {
@@ -1954,11 +1954,11 @@
       "name": "台新臺灣IC設計",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00949": {
@@ -1966,11 +1966,11 @@
       "name": "復華日本龍頭",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00951": {
@@ -1978,11 +1978,11 @@
       "name": "台新日本半導體",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00952": {
@@ -1990,11 +1990,11 @@
       "name": "凱基台灣AI 50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00953B": {
@@ -2002,11 +2002,11 @@
       "name": "群益優選非投等債",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00954": {
@@ -2014,11 +2014,11 @@
       "name": "中信日本半導體",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00956": {
@@ -2026,11 +2026,11 @@
       "name": "中信日經高股息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00960": {
@@ -2038,11 +2038,11 @@
       "name": "野村全球航運龍頭",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00961": {
@@ -2050,11 +2050,11 @@
       "name": "FT臺灣永續高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00962": {
@@ -2062,11 +2062,11 @@
       "name": "台新AI優息動能",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00963": {
@@ -2074,11 +2074,11 @@
       "name": "中信全球高股息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00964": {
@@ -2086,11 +2086,11 @@
       "name": "中信亞太高股息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00965": {
@@ -2098,11 +2098,11 @@
       "name": "元大航太防衛科技",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00971": {
@@ -2110,11 +2110,11 @@
       "name": "野村美國研發龍頭",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00972": {
@@ -2122,11 +2122,11 @@
       "name": "野村日本動能高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009800": {
@@ -2134,11 +2134,11 @@
       "name": "中信NASDAQ",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009801": {
@@ -2146,11 +2146,11 @@
       "name": "中信美國創新科技",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009802": {
@@ -2158,11 +2158,11 @@
       "name": "富邦旗艦50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009803": {
@@ -2170,11 +2170,11 @@
       "name": "玉山市值動能50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009804": {
@@ -2182,11 +2182,11 @@
       "name": "聯邦台精彩50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009805": {
@@ -2194,11 +2194,11 @@
       "name": "新光美國電力基建",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009808": {
@@ -2206,11 +2206,11 @@
       "name": "華南永昌優選50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009809": {
@@ -2218,11 +2218,11 @@
       "name": "富邦淨零ESG50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00980A": {
@@ -2230,11 +2230,11 @@
       "name": "主動野村臺灣優選",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009810": {
@@ -2242,11 +2242,11 @@
       "name": "玉山全球藍籌100",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009811": {
@@ -2254,11 +2254,11 @@
       "name": "統一美國50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009812": {
@@ -2266,11 +2266,11 @@
       "name": "野村日本東證",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009813": {
@@ -2278,11 +2278,11 @@
       "name": "貝萊德標普卓越50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009816": {
@@ -2290,11 +2290,11 @@
       "name": "凱基台灣TOP50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009817": {
@@ -2302,11 +2302,11 @@
       "name": "國泰日本不動產",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "009818": {
@@ -2314,11 +2314,11 @@
       "name": "華南永昌NASDAQxT",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00981A": {
@@ -2326,11 +2326,11 @@
       "name": "主動統一台股增長",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00981T": {
@@ -2338,11 +2338,11 @@
       "name": "平衡凱基雙核收息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00982A": {
@@ -2350,11 +2350,11 @@
       "name": "主動群益台灣強棒",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00982D": {
@@ -2362,11 +2362,11 @@
       "name": "主動富邦動態入息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00982T": {
@@ -2374,11 +2374,11 @@
       "name": "平衡兆豐台美動能",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00983A": {
@@ -2386,11 +2386,11 @@
       "name": "主動中信ARK創新",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00983D": {
@@ -2398,11 +2398,11 @@
       "name": "主動富邦複合收益",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00984A": {
@@ -2410,11 +2410,11 @@
       "name": "主動安聯台灣高息",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00984D": {
@@ -2422,11 +2422,11 @@
       "name": "主動聯博全球非投",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00985A": {
@@ -2434,11 +2434,11 @@
       "name": "主動野村台灣50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00985B": {
@@ -2446,11 +2446,11 @@
       "name": "群益ESG投等債0-5",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00986A": {
@@ -2458,11 +2458,11 @@
       "name": "主動台新龍頭成長",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00987A": {
@@ -2470,11 +2470,11 @@
       "name": "主動台新優勢成長",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00988A": {
@@ -2482,11 +2482,11 @@
       "name": "主動統一全球創新",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00989A": {
@@ -2494,11 +2494,11 @@
       "name": "主動摩根美國科技",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00990A": {
@@ -2506,11 +2506,11 @@
       "name": "主動元大AI新經濟",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00991A": {
@@ -2518,11 +2518,11 @@
       "name": "主動復華未來50",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00992A": {
@@ -2530,11 +2530,11 @@
       "name": "主動群益科技創新",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00993A": {
@@ -2542,11 +2542,11 @@
       "name": "主動安聯台灣",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00994A": {
@@ -2554,11 +2554,11 @@
       "name": "主動第一金台股優",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00995A": {
@@ -2566,11 +2566,11 @@
       "name": "主動中信台灣卓越",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00996A": {
@@ -2578,11 +2578,11 @@
       "name": "主動兆豐台灣豐收",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "00997A": {
@@ -2590,11 +2590,11 @@
       "name": "主動群益美國增長",
       "industry": "ETF",
       "freshness": {
-        "days_old": 7,
-        "level": "stale",
-        "label": "🔴 逾3天"
+        "days_old": 0,
+        "level": "today",
+        "label": "🟢 今日"
       },
-      "last_succeeded_at": "2026-12-05T10:04:13Z",
+      "last_succeeded_at": "2026-12-12T16:23:37Z",
       "in_snapshot": true
     },
     "1101": {
@@ -4807,7 +4807,7 @@
     },
     "1721": {
       "symbol": "1721",
-      "name": "國慶科技",
+      "name": "三晃",
       "industry": "化學生技醫療",
       "freshness": {
         "days_old": 2,
@@ -5056,6 +5056,18 @@
       },
       "last_succeeded_at": "2026-05-12T12:01:54Z",
       "in_snapshot": true
+    },
+    "1780": {
+      "symbol": "1780",
+      "name": "立弘",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
     },
     "1781": {
       "symbol": "1781",
@@ -5803,7 +5815,7 @@
     },
     "2072": {
       "symbol": "2072",
-      "name": "世紀能源",
+      "name": "世紀風電",
       "industry": "綠能環保",
       "freshness": {
         "days_old": 2,
@@ -6125,6 +6137,18 @@
       "last_succeeded_at": "2026-11-17T19:00:36Z",
       "in_snapshot": true
     },
+    "2237": {
+      "symbol": "2237",
+      "name": "華德動能-創",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "2239": {
       "symbol": "2239",
       "name": "英利-KY",
@@ -6184,6 +6208,18 @@
       },
       "last_succeeded_at": "2026-05-12T12:04:58Z",
       "in_snapshot": true
+    },
+    "2249": {
+      "symbol": "2249",
+      "name": "湧盛",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
     },
     "2250": {
       "symbol": "2250",
@@ -9437,6 +9473,18 @@
       "last_succeeded_at": "2026-05-03T17:36:10Z",
       "in_snapshot": true
     },
+    "2938": {
+      "symbol": "2938",
+      "name": "床的世界",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "2939": {
       "symbol": "2939",
       "name": "永邑-KY",
@@ -11849,6 +11897,18 @@
       "last_succeeded_at": "2026-05-03T17:41:27Z",
       "in_snapshot": true
     },
+    "3485": {
+      "symbol": "3485",
+      "name": "敘豐",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "3489": {
       "symbol": "3489",
       "name": "森寶",
@@ -12379,7 +12439,7 @@
     },
     "3565": {
       "symbol": "3565",
-      "name": "山太士",
+      "name": "3565",
       "industry": "",
       "freshness": {
         "days_old": 0,
@@ -12387,7 +12447,7 @@
         "label": "🟢 今日"
       },
       "last_succeeded_at": "2026-12-12T03:03:16Z",
-      "in_snapshot": true
+      "in_snapshot": false
     },
     "3567": {
       "symbol": "3567",
@@ -13239,7 +13299,7 @@
         "label": "🔴 逾3天"
       },
       "last_succeeded_at": "2026-12-07T23:53:58Z",
-      "in_snapshot": true
+      "in_snapshot": false
     },
     "4102": {
       "symbol": "4102",
@@ -13783,7 +13843,7 @@
     },
     "4178": {
       "symbol": "4178",
-      "name": "4178",
+      "name": "永笙-KY",
       "industry": "",
       "freshness": {
         "days_old": 223,
@@ -13840,6 +13900,18 @@
       },
       "last_succeeded_at": "2026-05-03T17:47:07Z",
       "in_snapshot": true
+    },
+    "4195": {
+      "symbol": "4195",
+      "name": "基米-創",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
     },
     "4198": {
       "symbol": "4198",
@@ -14681,6 +14753,18 @@
       "last_succeeded_at": "2026-05-03T17:49:18Z",
       "in_snapshot": true
     },
+    "4582": {
+      "symbol": "4582",
+      "name": "聚恆-創",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "4583": {
       "symbol": "4583",
       "name": "台灣精銳",
@@ -15007,7 +15091,7 @@
     },
     "4747": {
       "symbol": "4747",
-      "name": "強生*",
+      "name": "強生製藥",
       "industry": "生技醫療業",
       "freshness": {
         "days_old": 5,
@@ -17539,7 +17623,7 @@
     },
     "5904": {
       "symbol": "5904",
-      "name": "寶雅*",
+      "name": "寶雅",
       "industry": "居家生活類",
       "freshness": {
         "days_old": 4,
@@ -19839,7 +19923,7 @@
         "label": "🔴 逾3天"
       },
       "last_succeeded_at": "2026-12-08T22:03:33Z",
-      "in_snapshot": true
+      "in_snapshot": false
     },
     "6469": {
       "symbol": "6469",
@@ -20680,6 +20764,18 @@
       },
       "last_succeeded_at": "2026-12-08T22:05:41Z",
       "in_snapshot": true
+    },
+    "6604": {
+      "symbol": "6604",
+      "name": "儒億",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
     },
     "6605": {
       "symbol": "6605",
@@ -21905,6 +22001,18 @@
       "last_succeeded_at": "2026-05-04T11:56:25Z",
       "in_snapshot": true
     },
+    "6825": {
+      "symbol": "6825",
+      "name": "和暢科技",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "6829": {
       "symbol": "6829",
       "name": "千附精密",
@@ -22301,6 +22409,18 @@
       "last_succeeded_at": "2026-05-04T11:57:28Z",
       "in_snapshot": true
     },
+    "6898": {
+      "symbol": "6898",
+      "name": "程曦資訊",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "6899": {
       "symbol": "6899",
       "name": "創為精密",
@@ -22625,6 +22745,18 @@
       "last_succeeded_at": "2026-10-05T07:31:06Z",
       "in_snapshot": true
     },
+    "6938": {
+      "symbol": "6938",
+      "name": "藍新資訊",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "6944": {
       "symbol": "6944",
       "name": "兆聯實業",
@@ -22639,7 +22771,7 @@
     },
     "6945": {
       "symbol": "6945",
-      "name": "6945",
+      "name": "圓祥生技",
       "industry": "",
       "freshness": {
         "days_old": 59,
@@ -22649,9 +22781,21 @@
       "last_succeeded_at": "2026-10-14T15:13:37Z",
       "in_snapshot": false
     },
+    "6947": {
+      "symbol": "6947",
+      "name": "台鎔科技",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "6949": {
       "symbol": "6949",
-      "name": "沛爾*-創",
+      "name": "沛爾生醫-創",
       "industry": "化學生技醫療",
       "freshness": {
         "days_old": 4,
@@ -22829,6 +22973,30 @@
       "last_succeeded_at": "2026-05-04T11:58:41Z",
       "in_snapshot": true
     },
+    "6983": {
+      "symbol": "6983",
+      "name": "華洋精機",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
+    "6986": {
+      "symbol": "6986",
+      "name": "和迅",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "6988": {
       "symbol": "6988",
       "name": "威力暘-創",
@@ -22961,6 +23129,18 @@
       "last_succeeded_at": "2026-05-04T11:58:52Z",
       "in_snapshot": true
     },
+    "7689": {
+      "symbol": "7689",
+      "name": "大鵬科CLMX",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "7703": {
       "symbol": "7703",
       "name": "銳澤",
@@ -23023,7 +23203,7 @@
     },
     "7710": {
       "symbol": "7710",
-      "name": "7710",
+      "name": "東擎科技",
       "industry": "",
       "freshness": {
         "days_old": 18,
@@ -23347,7 +23527,7 @@
     },
     "7760": {
       "symbol": "7760",
-      "name": "7760",
+      "name": "享溫馨",
       "industry": "",
       "freshness": {
         "days_old": 222,
@@ -23381,6 +23561,18 @@
       "last_succeeded_at": "2026-12-08T22:09:47Z",
       "in_snapshot": true
     },
+    "7768": {
+      "symbol": "7768",
+      "name": "頌勝科技",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "7769": {
       "symbol": "7769",
       "name": "鴻勁",
@@ -23407,7 +23599,7 @@
     },
     "7772": {
       "symbol": "7772",
-      "name": "7772",
+      "name": "耀穎",
       "industry": "",
       "freshness": {
         "days_old": 59,
@@ -23503,7 +23695,7 @@
     },
     "7794": {
       "symbol": "7794",
-      "name": "7794",
+      "name": "宏碁智新",
       "industry": "",
       "freshness": {
         "days_old": 222,
@@ -23537,6 +23729,18 @@
       "last_succeeded_at": "2026-12-12T03:05:40Z",
       "in_snapshot": true
     },
+    "7803": {
+      "symbol": "7803",
+      "name": "雲象科技-創",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "7805": {
       "symbol": "7805",
       "name": "威聯通",
@@ -23548,6 +23752,18 @@
       },
       "last_succeeded_at": "2026-05-04T12:00:39Z",
       "in_snapshot": true
+    },
+    "7806": {
+      "symbol": "7806",
+      "name": "精華生醫",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
     },
     "7810": {
       "symbol": "7810",
@@ -23573,9 +23789,57 @@
       "last_succeeded_at": "2026-05-04T12:00:41Z",
       "in_snapshot": true
     },
+    "7812": {
+      "symbol": "7812",
+      "name": "稜研科技*-創",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
+    "7814": {
+      "symbol": "7814",
+      "name": "海昌生技",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
+    "7818": {
+      "symbol": "7818",
+      "name": "溢泰實業",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
+    "7819": {
+      "symbol": "7819",
+      "name": "精誠金融",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "7820": {
       "symbol": "7820",
-      "name": "7820",
+      "name": "立盈",
       "industry": "",
       "freshness": {
         "days_old": 222,
@@ -23587,7 +23851,7 @@
     },
     "7821": {
       "symbol": "7821",
-      "name": "7821",
+      "name": "神數",
       "industry": "",
       "freshness": {
         "days_old": 222,
@@ -23623,7 +23887,7 @@
     },
     "7825": {
       "symbol": "7825",
-      "name": "7825",
+      "name": "和亞智慧",
       "industry": "",
       "freshness": {
         "days_old": 68,
@@ -23633,9 +23897,21 @@
       "last_succeeded_at": "2026-10-05T07:32:08Z",
       "in_snapshot": false
     },
+    "7827": {
+      "symbol": "7827",
+      "name": "漢康-KY創",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "7828": {
       "symbol": "7828",
-      "name": "7828",
+      "name": "創新服務",
       "industry": "",
       "freshness": {
         "days_old": 222,
@@ -23645,9 +23921,57 @@
       "last_succeeded_at": "2026-05-04T12:00:46Z",
       "in_snapshot": false
     },
+    "7835": {
+      "symbol": "7835",
+      "name": "永悅健康-創",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
+    "7839": {
+      "symbol": "7839",
+      "name": "達人網",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
+    "7842": {
+      "symbol": "7842",
+      "name": "天能綠電",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
+    "7848": {
+      "symbol": "7848",
+      "name": "騏億鑫",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
     "7855": {
       "symbol": "7855",
-      "name": "7855",
+      "name": "和運租車",
       "industry": "",
       "freshness": {
         "days_old": 68,
@@ -23659,7 +23983,7 @@
     },
     "7856": {
       "symbol": "7856",
-      "name": "7856",
+      "name": "漢測",
       "industry": "",
       "freshness": {
         "days_old": 18,
@@ -23667,6 +23991,42 @@
         "label": "🔴 逾3天"
       },
       "last_succeeded_at": "2026-11-24T20:58:52Z",
+      "in_snapshot": false
+    },
+    "7867": {
+      "symbol": "7867",
+      "name": "特力屋",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
+    "7869": {
+      "symbol": "7869",
+      "name": "宏于電機",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
+      "in_snapshot": false
+    },
+    "7889": {
+      "symbol": "7889",
+      "name": "騰勢",
+      "industry": "",
+      "freshness": {
+        "days_old": null,
+        "level": "unknown",
+        "label": "⚪ 未更新"
+      },
+      "last_succeeded_at": "",
       "in_snapshot": false
     },
     "8011": {
