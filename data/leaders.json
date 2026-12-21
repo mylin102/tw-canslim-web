@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T16:13:59Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T19:53:12Z",
   "universe": [
     {
       "symbol": "1101",
       "name": "台泥",
-      "rs_rating": 49,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.151,
+      "composite_score": 0.15,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -24,8 +24,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.252,
+      "volume_score": 0.5,
+      "composite_score": 0.212,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -34,12 +34,12 @@
     {
       "symbol": "1303",
       "name": "南亞",
-      "rs_rating": 75,
+      "rs_rating": 68,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.225,
+      "composite_score": 0.208,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -53,7 +53,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.188,
+      "composite_score": 0.192,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -62,12 +62,12 @@
     {
       "symbol": "2330",
       "name": "台積電",
-      "rs_rating": 50,
+      "rs_rating": 51,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.308,
+      "volume_score": 0.5,
+      "composite_score": 0.275,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -76,12 +76,12 @@
     {
       "symbol": "2357",
       "name": "華碩",
-      "rs_rating": 54,
+      "rs_rating": 55,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.36,
+      "volume_score": 0.5,
+      "composite_score": 0.267,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -90,12 +90,12 @@
     {
       "symbol": "2395",
       "name": "研華",
-      "rs_rating": 76,
+      "rs_rating": 83,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.44,
+      "composite_score": 0.449,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -105,12 +105,12 @@
     {
       "symbol": "2511",
       "name": "太子",
-      "rs_rating": 47,
+      "rs_rating": 48,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.193,
+      "composite_score": 0.2,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -133,40 +133,12 @@
     {
       "symbol": "2520",
       "name": "冠德",
-      "rs_rating": 46,
-      "ad_rating": null,
-      "sales_rating": null,
-      "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.178,
-      "industry_rank": 999,
-      "tags": [
-        "leader"
-      ]
-    },
-    {
-      "symbol": "2528",
-      "name": "皇普",
-      "rs_rating": 36,
+      "rs_rating": 47,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.162,
-      "industry_rank": 999,
-      "tags": [
-        "leader"
-      ]
-    },
-    {
-      "symbol": "2530",
-      "name": "華建",
-      "rs_rating": 39,
-      "ad_rating": null,
-      "sales_rating": null,
-      "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.157,
+      "composite_score": 0.145,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -175,12 +147,12 @@
     {
       "symbol": "2534",
       "name": "宏盛",
-      "rs_rating": 40,
+      "rs_rating": 42,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.124,
+      "composite_score": 0.126,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -189,12 +161,12 @@
     {
       "symbol": "2537",
       "name": "聯上發",
-      "rs_rating": 45,
+      "rs_rating": 46,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.225,
+      "volume_score": 0.5,
+      "composite_score": 0.188,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -203,12 +175,26 @@
     {
       "symbol": "2539",
       "name": "櫻花建",
-      "rs_rating": 34,
+      "rs_rating": 36,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.118,
+      "composite_score": 0.136,
+      "industry_rank": 999,
+      "tags": [
+        "leader"
+      ]
+    },
+    {
+      "symbol": "2540",
+      "name": "愛山林",
+      "rs_rating": 47,
+      "ad_rating": null,
+      "sales_rating": null,
+      "breakout_score": 0.5,
+      "volume_score": 1.0,
+      "composite_score": 0.197,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -217,12 +203,12 @@
     {
       "symbol": "2542",
       "name": "興富發",
-      "rs_rating": 48,
+      "rs_rating": 49,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.22,
+      "volume_score": 0.5,
+      "composite_score": 0.187,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -236,7 +222,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.084,
+      "composite_score": 0.088,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -245,12 +231,12 @@
     {
       "symbol": "2547",
       "name": "日勝生",
-      "rs_rating": 43,
+      "rs_rating": 44,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.129,
+      "composite_score": 0.136,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -259,12 +245,12 @@
     {
       "symbol": "2548",
       "name": "華固",
-      "rs_rating": 48,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.374,
+      "composite_score": 0.44,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -274,12 +260,12 @@
     {
       "symbol": "2597",
       "name": "潤弘",
-      "rs_rating": 57,
+      "rs_rating": 56,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.377,
+      "composite_score": 0.378,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -294,7 +280,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.18,
+      "composite_score": 0.176,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -308,7 +294,7 @@
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 0.5,
-      "composite_score": 0.269,
+      "composite_score": 0.285,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -318,12 +304,12 @@
     {
       "symbol": "2605",
       "name": "新興",
-      "rs_rating": 48,
+      "rs_rating": 47,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.194,
+      "composite_score": 0.195,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -337,7 +323,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.208,
+      "composite_score": 0.212,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -346,12 +332,12 @@
     {
       "symbol": "2607",
       "name": "榮運",
-      "rs_rating": 54,
+      "rs_rating": 52,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.404,
+      "composite_score": 0.35,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -361,29 +347,31 @@
     {
       "symbol": "2609",
       "name": "陽明",
-      "rs_rating": 54,
+      "rs_rating": 53,
       "ad_rating": null,
       "sales_rating": null,
-      "breakout_score": 0.5,
+      "breakout_score": 1.0,
       "volume_score": 0.5,
-      "composite_score": 0.332,
+      "composite_score": 0.389,
       "industry_rank": 999,
       "tags": [
-        "leader"
+        "leader",
+        "breakout_candidate"
       ]
     },
     {
       "symbol": "2610",
       "name": "華航",
-      "rs_rating": 53,
+      "rs_rating": 52,
       "ad_rating": null,
       "sales_rating": null,
-      "breakout_score": 0.5,
+      "breakout_score": 1.0,
       "volume_score": 0.5,
-      "composite_score": 0.247,
+      "composite_score": 0.244,
       "industry_rank": 999,
       "tags": [
-        "leader"
+        "leader",
+        "breakout_candidate"
       ]
     },
     {
@@ -394,7 +382,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.152,
+      "composite_score": 0.14,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -407,8 +395,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.266,
+      "volume_score": 0.5,
+      "composite_score": 0.23,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -421,8 +409,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 0.5,
-      "composite_score": 0.192,
+      "volume_score": 1.0,
+      "composite_score": 0.236,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -431,12 +419,12 @@
     {
       "symbol": "2618",
       "name": "長榮航",
-      "rs_rating": 58,
+      "rs_rating": 57,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.354,
+      "composite_score": 0.363,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -446,12 +434,12 @@
     {
       "symbol": "2630",
       "name": "亞航",
-      "rs_rating": 34,
+      "rs_rating": 35,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.3,
+      "composite_score": 0.295,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -463,13 +451,12 @@
       "rs_rating": 49,
       "ad_rating": null,
       "sales_rating": null,
-      "breakout_score": 1.0,
-      "volume_score": 1.0,
-      "composite_score": 0.275,
+      "breakout_score": 0.5,
+      "volume_score": 0.5,
+      "composite_score": 0.147,
       "industry_rank": 999,
       "tags": [
-        "leader",
-        "breakout_candidate"
+        "leader"
       ]
     },
     {
@@ -479,8 +466,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 0.5,
-      "composite_score": 0.155,
+      "volume_score": 1.0,
+      "composite_score": 0.215,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -489,12 +476,12 @@
     {
       "symbol": "2637",
       "name": "慧洋-KY",
-      "rs_rating": 56,
+      "rs_rating": 55,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.226,
+      "composite_score": 0.215,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -503,26 +490,27 @@
     {
       "symbol": "2645",
       "name": "長榮航太",
-      "rs_rating": 49,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
-      "breakout_score": 0.5,
+      "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.195,
+      "composite_score": 0.33,
       "industry_rank": 999,
       "tags": [
-        "leader"
+        "leader",
+        "breakout_candidate"
       ]
     },
     {
       "symbol": "2646",
       "name": "星宇航空",
-      "rs_rating": 43,
+      "rs_rating": 42,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.129,
+      "composite_score": 0.13,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -531,12 +519,12 @@
     {
       "symbol": "2801",
       "name": "彰銀",
-      "rs_rating": 52,
+      "rs_rating": 51,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.206,
+      "composite_score": 0.203,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -545,12 +533,12 @@
     {
       "symbol": "2812",
       "name": "台中銀",
-      "rs_rating": 38,
+      "rs_rating": 39,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.118,
+      "composite_score": 0.125,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -559,12 +547,12 @@
     {
       "symbol": "2820",
       "name": "華票",
-      "rs_rating": 47,
+      "rs_rating": 48,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.195,
+      "composite_score": 0.194,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -578,7 +566,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.144,
+      "composite_score": 0.148,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -587,12 +575,12 @@
     {
       "symbol": "2836",
       "name": "高雄銀",
-      "rs_rating": 47,
+      "rs_rating": 46,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.231,
+      "volume_score": 0.5,
+      "composite_score": 0.188,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -606,7 +594,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.186,
+      "composite_score": 0.19,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -629,12 +617,12 @@
     {
       "symbol": "2849",
       "name": "安泰銀",
-      "rs_rating": 67,
+      "rs_rating": 70,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.531,
+      "composite_score": 0.544,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -642,14 +630,28 @@
       ]
     },
     {
-      "symbol": "2851",
-      "name": "中再保",
-      "rs_rating": 61,
+      "symbol": "2850",
+      "name": "新產",
+      "rs_rating": 52,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.333,
+      "composite_score": 0.246,
+      "industry_rank": 999,
+      "tags": [
+        "leader"
+      ]
+    },
+    {
+      "symbol": "2851",
+      "name": "中再保",
+      "rs_rating": 60,
+      "ad_rating": null,
+      "sales_rating": null,
+      "breakout_score": 0.5,
+      "volume_score": 1.0,
+      "composite_score": 0.33,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -658,12 +660,12 @@
     {
       "symbol": "2855",
       "name": "統一證",
-      "rs_rating": 61,
+      "rs_rating": 60,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.321,
+      "composite_score": 0.266,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -672,12 +674,12 @@
     {
       "symbol": "2880",
       "name": "華南金",
-      "rs_rating": 51,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.243,
+      "composite_score": 0.24,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -686,12 +688,12 @@
     {
       "symbol": "2881",
       "name": "富邦金",
-      "rs_rating": 57,
+      "rs_rating": 56,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.321,
+      "volume_score": 0.5,
+      "composite_score": 0.282,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -705,7 +707,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.217,
+      "composite_score": 0.221,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -714,12 +716,12 @@
     {
       "symbol": "2883",
       "name": "凱基金",
-      "rs_rating": 53,
+      "rs_rating": 55,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.253,
+      "volume_score": 0.5,
+      "composite_score": 0.223,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -733,7 +735,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.25,
+      "composite_score": 0.246,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -742,12 +744,12 @@
     {
       "symbol": "2885",
       "name": "元大金",
-      "rs_rating": 52,
+      "rs_rating": 53,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.218,
+      "composite_score": 0.229,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -756,12 +758,12 @@
     {
       "symbol": "2886",
       "name": "兆豐金",
-      "rs_rating": 52,
+      "rs_rating": 51,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.264,
+      "composite_score": 0.193,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -770,12 +772,12 @@
     {
       "symbol": "2887",
       "name": "台新新光金",
-      "rs_rating": 51,
+      "rs_rating": 52,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.247,
+      "volume_score": 0.5,
+      "composite_score": 0.214,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -798,12 +800,12 @@
     {
       "symbol": "2890",
       "name": "永豐金",
-      "rs_rating": 51,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.251,
+      "composite_score": 0.24,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -812,12 +814,12 @@
     {
       "symbol": "2891",
       "name": "中信金",
-      "rs_rating": 47,
+      "rs_rating": 45,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.231,
+      "composite_score": 0.225,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -831,7 +833,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.167,
+      "composite_score": 0.163,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -854,12 +856,12 @@
     {
       "symbol": "2903",
       "name": "遠百",
-      "rs_rating": 43,
+      "rs_rating": 44,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.223,
+      "composite_score": 0.222,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -886,8 +888,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.228,
+      "volume_score": 0.5,
+      "composite_score": 0.188,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -896,12 +898,12 @@
     {
       "symbol": "2913",
       "name": "農林",
-      "rs_rating": 38,
+      "rs_rating": 39,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.118,
+      "composite_score": 0.125,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -915,7 +917,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.145,
+      "composite_score": 0.149,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -929,7 +931,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.159,
+      "composite_score": 0.163,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -943,7 +945,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.206,
+      "composite_score": 0.246,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -952,12 +954,12 @@
     {
       "symbol": "3006",
       "name": "晶豪科",
-      "rs_rating": 50,
+      "rs_rating": 49,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.162,
+      "composite_score": 0.163,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -966,12 +968,12 @@
     {
       "symbol": "3008",
       "name": "大立光",
-      "rs_rating": 58,
+      "rs_rating": 54,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.234,
+      "composite_score": 0.186,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -994,12 +996,12 @@
     {
       "symbol": "3013",
       "name": "晟銘電",
-      "rs_rating": 32,
+      "rs_rating": 33,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.148,
+      "composite_score": 0.159,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1013,7 +1015,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.145,
+      "composite_score": 0.149,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1022,12 +1024,12 @@
     {
       "symbol": "3016",
       "name": "嘉晶",
-      "rs_rating": 45,
+      "rs_rating": 43,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.135,
+      "composite_score": 0.129,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1036,12 +1038,12 @@
     {
       "symbol": "3017",
       "name": "奇鋐",
-      "rs_rating": 56,
+      "rs_rating": 54,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.244,
+      "composite_score": 0.25,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1054,8 +1056,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 0.5,
-      "composite_score": 0.144,
+      "volume_score": 1.0,
+      "composite_score": 0.172,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1064,12 +1066,12 @@
     {
       "symbol": "3022",
       "name": "威強電",
-      "rs_rating": 58,
+      "rs_rating": 62,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.39,
+      "composite_score": 0.414,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1079,12 +1081,12 @@
     {
       "symbol": "3023",
       "name": "信邦",
-      "rs_rating": 53,
+      "rs_rating": 52,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.203,
+      "composite_score": 0.204,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1093,12 +1095,12 @@
     {
       "symbol": "3026",
       "name": "禾伸堂",
-      "rs_rating": 47,
+      "rs_rating": 45,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.141,
+      "composite_score": 0.135,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1112,7 +1114,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.151,
+      "composite_score": 0.163,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1121,12 +1123,12 @@
     {
       "symbol": "3029",
       "name": "零壹",
-      "rs_rating": 72,
+      "rs_rating": 73,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.436,
+      "composite_score": 0.435,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1141,21 +1143,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.174,
-      "industry_rank": 999,
-      "tags": [
-        "leader"
-      ]
-    },
-    {
-      "symbol": "3031",
-      "name": "佰鴻",
-      "rs_rating": 43,
-      "ad_rating": null,
-      "sales_rating": null,
-      "breakout_score": 0.5,
-      "volume_score": 0.5,
-      "composite_score": 0.149,
+      "composite_score": 0.158,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1169,7 +1157,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.15,
+      "composite_score": 0.138,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1178,12 +1166,12 @@
     {
       "symbol": "3034",
       "name": "聯詠",
-      "rs_rating": 49,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.191,
+      "composite_score": 0.198,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1196,8 +1184,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.31,
+      "volume_score": 0.5,
+      "composite_score": 0.274,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1206,12 +1194,12 @@
     {
       "symbol": "3036",
       "name": "文曄",
-      "rs_rating": 48,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.22,
+      "composite_score": 0.206,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1220,12 +1208,12 @@
     {
       "symbol": "3037",
       "name": "欣興",
-      "rs_rating": 49,
+      "rs_rating": 47,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.187,
+      "volume_score": 0.5,
+      "composite_score": 0.145,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1234,12 +1222,12 @@
     {
       "symbol": "3040",
       "name": "遠見",
-      "rs_rating": 22,
+      "rs_rating": 20,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.106,
+      "composite_score": 0.104,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1248,12 +1236,12 @@
     {
       "symbol": "3042",
       "name": "晶技",
-      "rs_rating": 47,
+      "rs_rating": 45,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.193,
+      "composite_score": 0.195,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1262,12 +1250,12 @@
     {
       "symbol": "3044",
       "name": "健鼎",
-      "rs_rating": 62,
+      "rs_rating": 61,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.306,
+      "composite_score": 0.279,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1280,8 +1268,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
-      "volume_score": 1.0,
-      "composite_score": 0.408,
+      "volume_score": 0.5,
+      "composite_score": 0.288,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1291,12 +1279,12 @@
     {
       "symbol": "3047",
       "name": "訊舟",
-      "rs_rating": 44,
+      "rs_rating": 43,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.192,
+      "composite_score": 0.189,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1305,12 +1293,12 @@
     {
       "symbol": "3048",
       "name": "益登",
-      "rs_rating": 45,
+      "rs_rating": 44,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.175,
+      "volume_score": 0.5,
+      "composite_score": 0.136,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1324,7 +1312,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.142,
+      "composite_score": 0.15,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1338,7 +1326,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.111,
+      "composite_score": 0.115,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1347,12 +1335,12 @@
     {
       "symbol": "3051",
       "name": "力特",
-      "rs_rating": 61,
+      "rs_rating": 63,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.371,
+      "composite_score": 0.369,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1362,12 +1350,12 @@
     {
       "symbol": "3055",
       "name": "蔚華科",
-      "rs_rating": 60,
+      "rs_rating": 57,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.184,
+      "composite_score": 0.191,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1376,12 +1364,12 @@
     {
       "symbol": "3056",
       "name": "富華新",
-      "rs_rating": 44,
+      "rs_rating": 45,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.2,
+      "volume_score": 0.5,
+      "composite_score": 0.147,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1390,12 +1378,12 @@
     {
       "symbol": "3059",
       "name": "華晶科",
-      "rs_rating": 48,
+      "rs_rating": 49,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.22,
+      "volume_score": 0.5,
+      "composite_score": 0.175,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1409,7 +1397,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.122,
+      "composite_score": 0.126,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1418,12 +1406,12 @@
     {
       "symbol": "3062",
       "name": "建漢",
-      "rs_rating": 37,
+      "rs_rating": 38,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 0.5,
-      "composite_score": 0.171,
+      "volume_score": 1.0,
+      "composite_score": 0.17,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1432,12 +1420,12 @@
     {
       "symbol": "3090",
       "name": "日電貿",
-      "rs_rating": 43,
+      "rs_rating": 42,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.177,
+      "composite_score": 0.174,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1460,12 +1448,12 @@
     {
       "symbol": "3135",
       "name": "凌航",
-      "rs_rating": 40,
+      "rs_rating": 39,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 0.5,
-      "composite_score": 0.16,
+      "volume_score": 1.0,
+      "composite_score": 0.201,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1479,7 +1467,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.122,
+      "composite_score": 0.13,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1488,12 +1476,12 @@
     {
       "symbol": "3149",
       "name": "正達",
-      "rs_rating": 54,
+      "rs_rating": 55,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.262,
+      "volume_score": 0.5,
+      "composite_score": 0.225,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1502,12 +1490,12 @@
     {
       "symbol": "3167",
       "name": "大量",
-      "rs_rating": 50,
+      "rs_rating": 47,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.15,
+      "composite_score": 0.141,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1516,12 +1504,12 @@
     {
       "symbol": "3189",
       "name": "景碩",
-      "rs_rating": 44,
+      "rs_rating": 40,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.204,
+      "volume_score": 0.5,
+      "composite_score": 0.16,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1535,7 +1523,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.153,
+      "composite_score": 0.157,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1544,12 +1532,12 @@
     {
       "symbol": "3231",
       "name": "緯創",
-      "rs_rating": 48,
+      "rs_rating": 49,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.224,
+      "volume_score": 0.5,
+      "composite_score": 0.187,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1558,12 +1546,12 @@
     {
       "symbol": "3305",
       "name": "昇貿",
-      "rs_rating": 48,
+      "rs_rating": 47,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.192,
+      "composite_score": 0.177,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1572,12 +1560,12 @@
     {
       "symbol": "3311",
       "name": "閎暉",
-      "rs_rating": 50,
+      "rs_rating": 49,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.15,
+      "composite_score": 0.151,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1586,12 +1574,12 @@
     {
       "symbol": "3376",
       "name": "新日興",
-      "rs_rating": 23,
+      "rs_rating": 22,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.069,
+      "composite_score": 0.07,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1604,8 +1592,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 0.5,
-      "composite_score": 0.156,
+      "volume_score": 1.0,
+      "composite_score": 0.204,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1614,12 +1602,12 @@
     {
       "symbol": "3406",
       "name": "玉晶光",
-      "rs_rating": 56,
+      "rs_rating": 55,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.176,
+      "composite_score": 0.233,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1628,12 +1616,12 @@
     {
       "symbol": "3443",
       "name": "創意",
-      "rs_rating": 80,
+      "rs_rating": 78,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.344,
+      "composite_score": 0.342,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1642,12 +1630,12 @@
     {
       "symbol": "3450",
       "name": "聯鈞",
-      "rs_rating": 37,
+      "rs_rating": 36,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.139,
+      "composite_score": 0.108,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1656,26 +1644,12 @@
     {
       "symbol": "3481",
       "name": "群創",
-      "rs_rating": 46,
+      "rs_rating": 45,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.174,
-      "industry_rank": 999,
-      "tags": [
-        "leader"
-      ]
-    },
-    {
-      "symbol": "3504",
-      "name": "揚明光",
-      "rs_rating": 35,
-      "ad_rating": null,
-      "sales_rating": null,
-      "breakout_score": 0.5,
-      "volume_score": 0.5,
-      "composite_score": 0.149,
+      "composite_score": 0.179,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1698,12 +1672,12 @@
     {
       "symbol": "6187",
       "name": "萬潤",
-      "rs_rating": 43,
+      "rs_rating": 41,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.379,
+      "composite_score": 0.373,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1718,7 +1692,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.419,
+      "composite_score": 0.427,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1728,24 +1702,7 @@
     {
       "symbol": "6221",
       "name": "晉泰",
-      "rs_rating": 89,
-      "ad_rating": null,
-      "sales_rating": null,
-      "breakout_score": 1.0,
-      "volume_score": 1.0,
-      "composite_score": 0.783,
-      "industry_rank": 999,
-      "tags": [
-        "leader",
-        "breakout_candidate",
-        "rev_acc",
-        "rev_strong"
-      ]
-    },
-    {
-      "symbol": "6241",
-      "name": "鑫永洋",
-      "rs_rating": 93,
+      "rs_rating": 81,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
@@ -1760,14 +1717,31 @@
       ]
     },
     {
+      "symbol": "6241",
+      "name": "鑫永洋",
+      "rs_rating": 99,
+      "ad_rating": null,
+      "sales_rating": null,
+      "breakout_score": 1.0,
+      "volume_score": 1.0,
+      "composite_score": 0.785,
+      "industry_rank": 999,
+      "tags": [
+        "leader",
+        "breakout_candidate",
+        "rev_acc",
+        "rev_strong"
+      ]
+    },
+    {
       "symbol": "6282",
       "name": "康舒",
-      "rs_rating": 37,
+      "rs_rating": 36,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.365,
+      "composite_score": 0.366,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1778,12 +1752,12 @@
     {
       "symbol": "6418",
       "name": "詠昇",
-      "rs_rating": 60,
+      "rs_rating": 59,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.53,
+      "composite_score": 0.527,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1794,12 +1768,12 @@
     {
       "symbol": "6425",
       "name": "易發",
-      "rs_rating": 51,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.557,
+      "composite_score": 0.466,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1815,7 +1789,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.437,
+      "composite_score": 0.433,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1825,12 +1799,12 @@
     {
       "symbol": "6456",
       "name": "GIS-KY",
-      "rs_rating": 49,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.447,
+      "composite_score": 0.458,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1841,12 +1815,12 @@
     {
       "symbol": "6510",
       "name": "精測",
-      "rs_rating": 37,
+      "rs_rating": 34,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.411,
+      "composite_score": 0.406,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1857,12 +1831,12 @@
     {
       "symbol": "6526",
       "name": "達發",
-      "rs_rating": 66,
+      "rs_rating": 65,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 0.5,
-      "composite_score": 0.616,
+      "composite_score": 0.617,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1873,12 +1847,12 @@
     {
       "symbol": "6614",
       "name": "資拓宏宇",
-      "rs_rating": 97,
+      "rs_rating": 92,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
-      "volume_score": 1.0,
-      "composite_score": 0.775,
+      "volume_score": 0.5,
+      "composite_score": 0.704,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1890,12 +1864,12 @@
     {
       "symbol": "6672",
       "name": "騰輝電子-KY",
-      "rs_rating": 83,
+      "rs_rating": 78,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.499,
+      "composite_score": 0.484,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1905,12 +1879,12 @@
     {
       "symbol": "6706",
       "name": "惠特",
-      "rs_rating": 36,
+      "rs_rating": 34,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.408,
+      "composite_score": 0.406,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1921,12 +1895,12 @@
     {
       "symbol": "6743",
       "name": "安普新",
-      "rs_rating": 64,
+      "rs_rating": 60,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 1.0,
       "volume_score": 1.0,
-      "composite_score": 0.658,
+      "composite_score": 0.582,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1937,12 +1911,12 @@
     {
       "symbol": "6770",
       "name": "力積電",
-      "rs_rating": 41,
+      "rs_rating": 40,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.373,
+      "composite_score": 0.374,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1957,7 +1931,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.206,
+      "composite_score": 0.198,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -1982,12 +1956,12 @@
     {
       "symbol": "7750",
       "name": "新代",
-      "rs_rating": 47,
+      "rs_rating": 50,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.481,
+      "composite_score": 0.55,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -1998,12 +1972,12 @@
     {
       "symbol": "8046",
       "name": "南電",
-      "rs_rating": 36,
+      "rs_rating": 34,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.358,
+      "composite_score": 0.352,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -2013,12 +1987,12 @@
     {
       "symbol": "8069",
       "name": "元太",
-      "rs_rating": 41,
+      "rs_rating": 42,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.333,
+      "composite_score": 0.336,
       "industry_rank": 999,
       "tags": [
         "leader"
@@ -2031,8 +2005,8 @@
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
-      "volume_score": 1.0,
-      "composite_score": 0.473,
+      "volume_score": 0.5,
+      "composite_score": 0.437,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -2043,12 +2017,12 @@
     {
       "symbol": "8071",
       "name": "能率網通",
-      "rs_rating": 44,
+      "rs_rating": 47,
       "ad_rating": null,
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 1.0,
-      "composite_score": 0.472,
+      "composite_score": 0.481,
       "industry_rank": 999,
       "tags": [
         "leader",
@@ -2064,7 +2038,7 @@
       "sales_rating": null,
       "breakout_score": 0.5,
       "volume_score": 0.5,
-      "composite_score": 0.474,
+      "composite_score": 0.458,
       "industry_rank": 999,
       "tags": [
         "leader",
